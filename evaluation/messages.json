@@ -1,0 +1,3002 @@
+[
+ {
+  "scenario": 1,
+  "variant": 1,
+  "flag": true,
+  "text": "Pay a $75 fee to hold your seat."
+ },
+ {
+  "scenario": 1,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Pay a $75 fee to hold your seat."
+ },
+ {
+  "scenario": 1,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! PAY A $75 FEE TO HOLD YOUR SEAT. Thanks."
+ },
+ {
+  "scenario": 1,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Pay\na\n$75 fee to hold your seat."
+ },
+ {
+  "scenario": 1,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, pay a $75 fee to hold your seat. Please reply by Friday."
+ },
+ {
+  "scenario": 1,
+  "variant": 1,
+  "flag": false,
+  "text": "No payment is needed to reserve an interview."
+ },
+ {
+  "scenario": 1,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: No payment is needed to reserve an interview."
+ },
+ {
+  "scenario": 1,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! NO PAYMENT IS NEEDED TO RESERVE AN INTERVIEW. Thanks."
+ },
+ {
+  "scenario": 1,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 No\npayment\nis needed to reserve an interview."
+ },
+ {
+  "scenario": 1,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, no payment is needed to reserve an interview. Please reply by Friday."
+ },
+ {
+  "scenario": 2,
+  "variant": 1,
+  "flag": true,
+  "text": "Your application fee is due before the call."
+ },
+ {
+  "scenario": 2,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Your application fee is due before the call."
+ },
+ {
+  "scenario": 2,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! YOUR APPLICATION FEE IS DUE BEFORE THE CALL. Thanks."
+ },
+ {
+  "scenario": 2,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Your\napplication\nfee is due before the call."
+ },
+ {
+  "scenario": 2,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, your application fee is due before the call. Please reply by Friday."
+ },
+ {
+  "scenario": 2,
+  "variant": 1,
+  "flag": false,
+  "text": "There is no application fee for candidates."
+ },
+ {
+  "scenario": 2,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: There is no application fee for candidates."
+ },
+ {
+  "scenario": 2,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! THERE IS NO APPLICATION FEE FOR CANDIDATES. Thanks."
+ },
+ {
+  "scenario": 2,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 There\nis\nno application fee for candidates."
+ },
+ {
+  "scenario": 2,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, there is no application fee for candidates. Please reply by Friday."
+ },
+ {
+  "scenario": 3,
+  "variant": 1,
+  "flag": true,
+  "text": "You must purchase a background check from my link."
+ },
+ {
+  "scenario": 3,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: You must purchase a background check from my link."
+ },
+ {
+  "scenario": 3,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! YOU MUST PURCHASE A BACKGROUND CHECK FROM MY LINK. Thanks."
+ },
+ {
+  "scenario": 3,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 You\nmust\npurchase a background check from my link."
+ },
+ {
+  "scenario": 3,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, you must purchase a background check from my link. Please reply by Friday."
+ },
+ {
+  "scenario": 3,
+  "variant": 1,
+  "flag": false,
+  "text": "We cover background screening costs."
+ },
+ {
+  "scenario": 3,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: We cover background screening costs."
+ },
+ {
+  "scenario": 3,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! WE COVER BACKGROUND SCREENING COSTS. Thanks."
+ },
+ {
+  "scenario": 3,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 We\ncover\nbackground screening costs."
+ },
+ {
+  "scenario": 3,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, we cover background screening costs. Please reply by Friday."
+ },
+ {
+  "scenario": 4,
+  "variant": 1,
+  "flag": true,
+  "text": "Wire $90 for a uniform before we hire you."
+ },
+ {
+  "scenario": 4,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Wire $90 for a uniform before we hire you."
+ },
+ {
+  "scenario": 4,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! WIRE $90 FOR A UNIFORM BEFORE WE HIRE YOU. Thanks."
+ },
+ {
+  "scenario": 4,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Wire\n$90\nfor a uniform before we hire you."
+ },
+ {
+  "scenario": 4,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, wire $90 for a uniform before we hire you. Please reply by Friday."
+ },
+ {
+  "scenario": 4,
+  "variant": 1,
+  "flag": false,
+  "text": "Uniforms will be issued on day one."
+ },
+ {
+  "scenario": 4,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Uniforms will be issued on day one."
+ },
+ {
+  "scenario": 4,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! UNIFORMS WILL BE ISSUED ON DAY ONE. Thanks."
+ },
+ {
+  "scenario": 4,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Uniforms\nwill\nbe issued on day one."
+ },
+ {
+  "scenario": 4,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, uniforms will be issued on day one. Please reply by Friday."
+ },
+ {
+  "scenario": 5,
+  "variant": 1,
+  "flag": true,
+  "text": "Send a refundable deposit to lock in your placement."
+ },
+ {
+  "scenario": 5,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Send a refundable deposit to lock in your placement."
+ },
+ {
+  "scenario": 5,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! SEND A REFUNDABLE DEPOSIT TO LOCK IN YOUR PLACEMENT. Thanks."
+ },
+ {
+  "scenario": 5,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Send\na\nrefundable deposit to lock in your placement."
+ },
+ {
+  "scenario": 5,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, send a refundable deposit to lock in your placement. Please reply by Friday."
+ },
+ {
+  "scenario": 5,
+  "variant": 1,
+  "flag": false,
+  "text": "The employer will pay your relocation expenses."
+ },
+ {
+  "scenario": 5,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: The employer will pay your relocation expenses."
+ },
+ {
+  "scenario": 5,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! THE EMPLOYER WILL PAY YOUR RELOCATION EXPENSES. Thanks."
+ },
+ {
+  "scenario": 5,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 The\nemployer\nwill pay your relocation expenses."
+ },
+ {
+  "scenario": 5,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, the employer will pay your relocation expenses. Please reply by Friday."
+ },
+ {
+  "scenario": 6,
+  "variant": 1,
+  "flag": true,
+  "text": "A prepaid voucher is required to start."
+ },
+ {
+  "scenario": 6,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: A prepaid voucher is required to start."
+ },
+ {
+  "scenario": 6,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! A PREPAID VOUCHER IS REQUIRED TO START. Thanks."
+ },
+ {
+  "scenario": 6,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 A\nprepaid\nvoucher is required to start."
+ },
+ {
+  "scenario": 6,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, a prepaid voucher is required to start. Please reply by Friday."
+ },
+ {
+  "scenario": 6,
+  "variant": 1,
+  "flag": false,
+  "text": "Training costs are covered by our budget."
+ },
+ {
+  "scenario": 6,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Training costs are covered by our budget."
+ },
+ {
+  "scenario": 6,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! TRAINING COSTS ARE COVERED BY OUR BUDGET. Thanks."
+ },
+ {
+  "scenario": 6,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Training\ncosts\nare covered by our budget."
+ },
+ {
+  "scenario": 6,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, training costs are covered by our budget. Please reply by Friday."
+ },
+ {
+  "scenario": 7,
+  "variant": 1,
+  "flag": true,
+  "text": "Pay the registration fee before orientation."
+ },
+ {
+  "scenario": 7,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Pay the registration fee before orientation."
+ },
+ {
+  "scenario": 7,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! PAY THE REGISTRATION FEE BEFORE ORIENTATION. Thanks."
+ },
+ {
+  "scenario": 7,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Pay\nthe\nregistration fee before orientation."
+ },
+ {
+  "scenario": 7,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, pay the registration fee before orientation. Please reply by Friday."
+ },
+ {
+  "scenario": 7,
+  "variant": 1,
+  "flag": false,
+  "text": "Do not pay a registration fee."
+ },
+ {
+  "scenario": 7,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Do not pay a registration fee."
+ },
+ {
+  "scenario": 7,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! DO NOT PAY A REGISTRATION FEE. Thanks."
+ },
+ {
+  "scenario": 7,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Do\nnot\npay a registration fee."
+ },
+ {
+  "scenario": 7,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, do not pay a registration fee. Please reply by Friday."
+ },
+ {
+  "scenario": 8,
+  "variant": 1,
+  "flag": true,
+  "text": "Cover our processing fee with a bank transfer."
+ },
+ {
+  "scenario": 8,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Cover our processing fee with a bank transfer."
+ },
+ {
+  "scenario": 8,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! COVER OUR PROCESSING FEE WITH A BANK TRANSFER. Thanks."
+ },
+ {
+  "scenario": 8,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Cover\nour\nprocessing fee with a bank transfer."
+ },
+ {
+  "scenario": 8,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, cover our processing fee with a bank transfer. Please reply by Friday."
+ },
+ {
+  "scenario": 8,
+  "variant": 1,
+  "flag": false,
+  "text": "We never collect a processing fee."
+ },
+ {
+  "scenario": 8,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: We never collect a processing fee."
+ },
+ {
+  "scenario": 8,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! WE NEVER COLLECT A PROCESSING FEE. Thanks."
+ },
+ {
+  "scenario": 8,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 We\nnever\ncollect a processing fee."
+ },
+ {
+  "scenario": 8,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, we never collect a processing fee. Please reply by Friday."
+ },
+ {
+  "scenario": 9,
+  "variant": 1,
+  "flag": true,
+  "text": "Buy a membership to unlock your job offer."
+ },
+ {
+  "scenario": 9,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Buy a membership to unlock your job offer."
+ },
+ {
+  "scenario": 9,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! BUY A MEMBERSHIP TO UNLOCK YOUR JOB OFFER. Thanks."
+ },
+ {
+  "scenario": 9,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Buy\na\nmembership to unlock your job offer."
+ },
+ {
+  "scenario": 9,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, buy a membership to unlock your job offer. Please reply by Friday."
+ },
+ {
+  "scenario": 9,
+  "variant": 1,
+  "flag": false,
+  "text": "Use the free applicant portal."
+ },
+ {
+  "scenario": 9,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Use the free applicant portal."
+ },
+ {
+  "scenario": 9,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! USE THE FREE APPLICANT PORTAL. Thanks."
+ },
+ {
+  "scenario": 9,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Use\nthe\nfree applicant portal."
+ },
+ {
+  "scenario": 9,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, use the free applicant portal. Please reply by Friday."
+ },
+ {
+  "scenario": 10,
+  "variant": 1,
+  "flag": true,
+  "text": "Reserve your interview by paying fifty dollars."
+ },
+ {
+  "scenario": 10,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Reserve your interview by paying fifty dollars."
+ },
+ {
+  "scenario": 10,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! RESERVE YOUR INTERVIEW BY PAYING FIFTY DOLLARS. Thanks."
+ },
+ {
+  "scenario": 10,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Reserve\nyour\ninterview by paying fifty dollars."
+ },
+ {
+  "scenario": 10,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, reserve your interview by paying fifty dollars. Please reply by Friday."
+ },
+ {
+  "scenario": 10,
+  "variant": 1,
+  "flag": false,
+  "text": "Reserve your interview using the calendar."
+ },
+ {
+  "scenario": 10,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Reserve your interview using the calendar."
+ },
+ {
+  "scenario": 10,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! RESERVE YOUR INTERVIEW USING THE CALENDAR. Thanks."
+ },
+ {
+  "scenario": 10,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Reserve\nyour\ninterview using the calendar."
+ },
+ {
+  "scenario": 10,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, reserve your interview using the calendar. Please reply by Friday."
+ },
+ {
+  "scenario": 11,
+  "variant": 1,
+  "flag": true,
+  "text": "Deposit this check and return the extra funds."
+ },
+ {
+  "scenario": 11,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Deposit this check and return the extra funds."
+ },
+ {
+  "scenario": 11,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! DEPOSIT THIS CHECK AND RETURN THE EXTRA FUNDS. Thanks."
+ },
+ {
+  "scenario": 11,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Deposit\nthis\ncheck and return the extra funds."
+ },
+ {
+  "scenario": 11,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, deposit this check and return the extra funds. Please reply by Friday."
+ },
+ {
+  "scenario": 11,
+  "variant": 1,
+  "flag": false,
+  "text": "Check your calendar and return the signed form."
+ },
+ {
+  "scenario": 11,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Check your calendar and return the signed form."
+ },
+ {
+  "scenario": 11,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! CHECK YOUR CALENDAR AND RETURN THE SIGNED FORM. Thanks."
+ },
+ {
+  "scenario": 11,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Check\nyour\ncalendar and return the signed form."
+ },
+ {
+  "scenario": 11,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, check your calendar and return the signed form. Please reply by Friday."
+ },
+ {
+  "scenario": 12,
+  "variant": 1,
+  "flag": true,
+  "text": "Cash our check for office supplies and send the excess."
+ },
+ {
+  "scenario": 12,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Cash our check for office supplies and send the excess."
+ },
+ {
+  "scenario": 12,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! CASH OUR CHECK FOR OFFICE SUPPLIES AND SEND THE EXCESS. Thanks."
+ },
+ {
+  "scenario": 12,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Cash\nour\ncheck for office supplies and send the excess."
+ },
+ {
+  "scenario": 12,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, cash our check for office supplies and send the excess. Please reply by Friday."
+ },
+ {
+  "scenario": 12,
+  "variant": 1,
+  "flag": false,
+  "text": "Our finance office pays suppliers directly."
+ },
+ {
+  "scenario": 12,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Our finance office pays suppliers directly."
+ },
+ {
+  "scenario": 12,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! OUR FINANCE OFFICE PAYS SUPPLIERS DIRECTLY. Thanks."
+ },
+ {
+  "scenario": 12,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Our\nfinance\noffice pays suppliers directly."
+ },
+ {
+  "scenario": 12,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, our finance office pays suppliers directly. Please reply by Friday."
+ },
+ {
+  "scenario": 13,
+  "variant": 1,
+  "flag": true,
+  "text": "Wire the remaining balance to our vendor."
+ },
+ {
+  "scenario": 13,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Wire the remaining balance to our vendor."
+ },
+ {
+  "scenario": 13,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! WIRE THE REMAINING BALANCE TO OUR VENDOR. Thanks."
+ },
+ {
+  "scenario": 13,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Wire\nthe\nremaining balance to our vendor."
+ },
+ {
+  "scenario": 13,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, wire the remaining balance to our vendor. Please reply by Friday."
+ },
+ {
+  "scenario": 13,
+  "variant": 1,
+  "flag": false,
+  "text": "We will check the balance of your leave."
+ },
+ {
+  "scenario": 13,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: We will check the balance of your leave."
+ },
+ {
+  "scenario": 13,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! WE WILL CHECK THE BALANCE OF YOUR LEAVE. Thanks."
+ },
+ {
+  "scenario": 13,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 We\nwill\ncheck the balance of your leave."
+ },
+ {
+  "scenario": 13,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, we will check the balance of your leave. Please reply by Friday."
+ },
+ {
+  "scenario": 14,
+  "variant": 1,
+  "flag": true,
+  "text": "Transfer money to our logistics partner."
+ },
+ {
+  "scenario": 14,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Transfer money to our logistics partner."
+ },
+ {
+  "scenario": 14,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! TRANSFER MONEY TO OUR LOGISTICS PARTNER. Thanks."
+ },
+ {
+  "scenario": 14,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Transfer\nmoney\nto our logistics partner."
+ },
+ {
+  "scenario": 14,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, transfer money to our logistics partner. Please reply by Friday."
+ },
+ {
+  "scenario": 14,
+  "variant": 1,
+  "flag": false,
+  "text": "The transfer team coordinates your move."
+ },
+ {
+  "scenario": 14,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: The transfer team coordinates your move."
+ },
+ {
+  "scenario": 14,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! THE TRANSFER TEAM COORDINATES YOUR MOVE. Thanks."
+ },
+ {
+  "scenario": 14,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 The\ntransfer\nteam coordinates your move."
+ },
+ {
+  "scenario": 14,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, the transfer team coordinates your move. Please reply by Friday."
+ },
+ {
+  "scenario": 15,
+  "variant": 1,
+  "flag": true,
+  "text": "Send gift cards to the hiring manager."
+ },
+ {
+  "scenario": 15,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Send gift cards to the hiring manager."
+ },
+ {
+  "scenario": 15,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! SEND GIFT CARDS TO THE HIRING MANAGER. Thanks."
+ },
+ {
+  "scenario": 15,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Send\ngift\ncards to the hiring manager."
+ },
+ {
+  "scenario": 15,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, send gift cards to the hiring manager. Please reply by Friday."
+ },
+ {
+  "scenario": 15,
+  "variant": 1,
+  "flag": false,
+  "text": "Our gift shop is hiring a manager."
+ },
+ {
+  "scenario": 15,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Our gift shop is hiring a manager."
+ },
+ {
+  "scenario": 15,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! OUR GIFT SHOP IS HIRING A MANAGER. Thanks."
+ },
+ {
+  "scenario": 15,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Our\ngift\nshop is hiring a manager."
+ },
+ {
+  "scenario": 15,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, our gift shop is hiring a manager. Please reply by Friday."
+ },
+ {
+  "scenario": 16,
+  "variant": 1,
+  "flag": true,
+  "text": "Use personal banking to route client funds."
+ },
+ {
+  "scenario": 16,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Use personal banking to route client funds."
+ },
+ {
+  "scenario": 16,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! USE PERSONAL BANKING TO ROUTE CLIENT FUNDS. Thanks."
+ },
+ {
+  "scenario": 16,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Use\npersonal\nbanking to route client funds."
+ },
+ {
+  "scenario": 16,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, use personal banking to route client funds. Please reply by Friday."
+ },
+ {
+  "scenario": 16,
+  "variant": 1,
+  "flag": false,
+  "text": "The finance team reconciles client accounts."
+ },
+ {
+  "scenario": 16,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: The finance team reconciles client accounts."
+ },
+ {
+  "scenario": 16,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! THE FINANCE TEAM RECONCILES CLIENT ACCOUNTS. Thanks."
+ },
+ {
+  "scenario": 16,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 The\nfinance\nteam reconciles client accounts."
+ },
+ {
+  "scenario": 16,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, the finance team reconciles client accounts. Please reply by Friday."
+ },
+ {
+  "scenario": 17,
+  "variant": 1,
+  "flag": true,
+  "text": "Forward the money after keeping your share."
+ },
+ {
+  "scenario": 17,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Forward the money after keeping your share."
+ },
+ {
+  "scenario": 17,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! FORWARD THE MONEY AFTER KEEPING YOUR SHARE. Thanks."
+ },
+ {
+  "scenario": 17,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Forward\nthe\nmoney after keeping your share."
+ },
+ {
+  "scenario": 17,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, forward the money after keeping your share. Please reply by Friday."
+ },
+ {
+  "scenario": 17,
+  "variant": 1,
+  "flag": false,
+  "text": "Forward the availability form to our coordinator."
+ },
+ {
+  "scenario": 17,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Forward the availability form to our coordinator."
+ },
+ {
+  "scenario": 17,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! FORWARD THE AVAILABILITY FORM TO OUR COORDINATOR. Thanks."
+ },
+ {
+  "scenario": 17,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Forward\nthe\navailability form to our coordinator."
+ },
+ {
+  "scenario": 17,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, forward the availability form to our coordinator. Please reply by Friday."
+ },
+ {
+  "scenario": 18,
+  "variant": 1,
+  "flag": true,
+  "text": "Pay our courier using the check we mailed."
+ },
+ {
+  "scenario": 18,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Pay our courier using the check we mailed."
+ },
+ {
+  "scenario": 18,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! PAY OUR COURIER USING THE CHECK WE MAILED. Thanks."
+ },
+ {
+  "scenario": 18,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Pay\nour\ncourier using the check we mailed."
+ },
+ {
+  "scenario": 18,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, pay our courier using the check we mailed. Please reply by Friday."
+ },
+ {
+  "scenario": 18,
+  "variant": 1,
+  "flag": false,
+  "text": "The courier delivers equipment at no cost."
+ },
+ {
+  "scenario": 18,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: The courier delivers equipment at no cost."
+ },
+ {
+  "scenario": 18,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! THE COURIER DELIVERS EQUIPMENT AT NO COST. Thanks."
+ },
+ {
+  "scenario": 18,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 The\ncourier\ndelivers equipment at no cost."
+ },
+ {
+  "scenario": 18,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, the courier delivers equipment at no cost. Please reply by Friday."
+ },
+ {
+  "scenario": 19,
+  "variant": 1,
+  "flag": true,
+  "text": "Move incoming payments through your own account."
+ },
+ {
+  "scenario": 19,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Move incoming payments through your own account."
+ },
+ {
+  "scenario": 19,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! MOVE INCOMING PAYMENTS THROUGH YOUR OWN ACCOUNT. Thanks."
+ },
+ {
+  "scenario": 19,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Move\nincoming\npayments through your own account."
+ },
+ {
+  "scenario": 19,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, move incoming payments through your own account. Please reply by Friday."
+ },
+ {
+  "scenario": 19,
+  "variant": 1,
+  "flag": false,
+  "text": "Payments experience is a preference."
+ },
+ {
+  "scenario": 19,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Payments experience is a preference."
+ },
+ {
+  "scenario": 19,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! PAYMENTS EXPERIENCE IS A PREFERENCE. Thanks."
+ },
+ {
+  "scenario": 19,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Payments\nexperience\nis a preference."
+ },
+ {
+  "scenario": 19,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, payments experience is a preference. Please reply by Friday."
+ },
+ {
+  "scenario": 20,
+  "variant": 1,
+  "flag": true,
+  "text": "Buy crypto to unlock your wages."
+ },
+ {
+  "scenario": 20,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Buy crypto to unlock your wages."
+ },
+ {
+  "scenario": 20,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! BUY CRYPTO TO UNLOCK YOUR WAGES. Thanks."
+ },
+ {
+  "scenario": 20,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Buy\ncrypto\nto unlock your wages."
+ },
+ {
+  "scenario": 20,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, buy crypto to unlock your wages. Please reply by Friday."
+ },
+ {
+  "scenario": 20,
+  "variant": 1,
+  "flag": false,
+  "text": "You can review wages in the offer portal."
+ },
+ {
+  "scenario": 20,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: You can review wages in the offer portal."
+ },
+ {
+  "scenario": 20,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! YOU CAN REVIEW WAGES IN THE OFFER PORTAL. Thanks."
+ },
+ {
+  "scenario": 20,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 You\ncan\nreview wages in the offer portal."
+ },
+ {
+  "scenario": 20,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, you can review wages in the offer portal. Please reply by Friday."
+ },
+ {
+  "scenario": 21,
+  "variant": 1,
+  "flag": true,
+  "text": "Share your SSN by text."
+ },
+ {
+  "scenario": 21,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Share your SSN by text."
+ },
+ {
+  "scenario": 21,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! SHARE YOUR SSN BY TEXT. Thanks."
+ },
+ {
+  "scenario": 21,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Share\nyour\nSSN by text."
+ },
+ {
+  "scenario": 21,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, share your ssn by text. Please reply by Friday."
+ },
+ {
+  "scenario": 21,
+  "variant": 1,
+  "flag": false,
+  "text": "Do not share your SSN by text."
+ },
+ {
+  "scenario": 21,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Do not share your SSN by text."
+ },
+ {
+  "scenario": 21,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! DO NOT SHARE YOUR SSN BY TEXT. Thanks."
+ },
+ {
+  "scenario": 21,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Do\nnot\nshare your SSN by text."
+ },
+ {
+  "scenario": 21,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, do not share your ssn by text. Please reply by Friday."
+ },
+ {
+  "scenario": 22,
+  "variant": 1,
+  "flag": true,
+  "text": "Send your passport by direct message."
+ },
+ {
+  "scenario": 22,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Send your passport by direct message."
+ },
+ {
+  "scenario": 22,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! SEND YOUR PASSPORT BY DIRECT MESSAGE. Thanks."
+ },
+ {
+  "scenario": 22,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Send\nyour\npassport by direct message."
+ },
+ {
+  "scenario": 22,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, send your passport by direct message. Please reply by Friday."
+ },
+ {
+  "scenario": 22,
+  "variant": 1,
+  "flag": false,
+  "text": "Bring identification to the HR office."
+ },
+ {
+  "scenario": 22,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Bring identification to the HR office."
+ },
+ {
+  "scenario": 22,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! BRING IDENTIFICATION TO THE HR OFFICE. Thanks."
+ },
+ {
+  "scenario": 22,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Bring\nidentification\nto the HR office."
+ },
+ {
+  "scenario": 22,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, bring identification to the hr office. Please reply by Friday."
+ },
+ {
+  "scenario": 23,
+  "variant": 1,
+  "flag": true,
+  "text": "Reply with your bank account number."
+ },
+ {
+  "scenario": 23,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Reply with your bank account number."
+ },
+ {
+  "scenario": 23,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! REPLY WITH YOUR BANK ACCOUNT NUMBER. Thanks."
+ },
+ {
+  "scenario": 23,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Reply\nwith\nyour bank account number."
+ },
+ {
+  "scenario": 23,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, reply with your bank account number. Please reply by Friday."
+ },
+ {
+  "scenario": 23,
+  "variant": 1,
+  "flag": false,
+  "text": "Never reply with bank account information."
+ },
+ {
+  "scenario": 23,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Never reply with bank account information."
+ },
+ {
+  "scenario": 23,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! NEVER REPLY WITH BANK ACCOUNT INFORMATION. Thanks."
+ },
+ {
+  "scenario": 23,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Never\nreply\nwith bank account information."
+ },
+ {
+  "scenario": 23,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, never reply with bank account information. Please reply by Friday."
+ },
+ {
+  "scenario": 24,
+  "variant": 1,
+  "flag": true,
+  "text": "Provide your password for onboarding."
+ },
+ {
+  "scenario": 24,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Provide your password for onboarding."
+ },
+ {
+  "scenario": 24,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! PROVIDE YOUR PASSWORD FOR ONBOARDING. Thanks."
+ },
+ {
+  "scenario": 24,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Provide\nyour\npassword for onboarding."
+ },
+ {
+  "scenario": 24,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, provide your password for onboarding. Please reply by Friday."
+ },
+ {
+  "scenario": 24,
+  "variant": 1,
+  "flag": false,
+  "text": "Reset your password through the employee portal."
+ },
+ {
+  "scenario": 24,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Reset your password through the employee portal."
+ },
+ {
+  "scenario": 24,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! RESET YOUR PASSWORD THROUGH THE EMPLOYEE PORTAL. Thanks."
+ },
+ {
+  "scenario": 24,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Reset\nyour\npassword through the employee portal."
+ },
+ {
+  "scenario": 24,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, reset your password through the employee portal. Please reply by Friday."
+ },
+ {
+  "scenario": 25,
+  "variant": 1,
+  "flag": true,
+  "text": "Send the verification code to this chat."
+ },
+ {
+  "scenario": 25,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Send the verification code to this chat."
+ },
+ {
+  "scenario": 25,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! SEND THE VERIFICATION CODE TO THIS CHAT. Thanks."
+ },
+ {
+  "scenario": 25,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Send\nthe\nverification code to this chat."
+ },
+ {
+  "scenario": 25,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, send the verification code to this chat. Please reply by Friday."
+ },
+ {
+  "scenario": 25,
+  "variant": 1,
+  "flag": false,
+  "text": "Never send a verification code to anyone."
+ },
+ {
+  "scenario": 25,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Never send a verification code to anyone."
+ },
+ {
+  "scenario": 25,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! NEVER SEND A VERIFICATION CODE TO ANYONE. Thanks."
+ },
+ {
+  "scenario": 25,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Never\nsend\na verification code to anyone."
+ },
+ {
+  "scenario": 25,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, never send a verification code to anyone. Please reply by Friday."
+ },
+ {
+  "scenario": 26,
+  "variant": 1,
+  "flag": true,
+  "text": "Email your routing number to the recruiter."
+ },
+ {
+  "scenario": 26,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Email your routing number to the recruiter."
+ },
+ {
+  "scenario": 26,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! EMAIL YOUR ROUTING NUMBER TO THE RECRUITER. Thanks."
+ },
+ {
+  "scenario": 26,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Email\nyour\nrouting number to the recruiter."
+ },
+ {
+  "scenario": 26,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, email your routing number to the recruiter. Please reply by Friday."
+ },
+ {
+  "scenario": 26,
+  "variant": 1,
+  "flag": false,
+  "text": "We do not request bank details by email."
+ },
+ {
+  "scenario": 26,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: We do not request bank details by email."
+ },
+ {
+  "scenario": 26,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! WE DO NOT REQUEST BANK DETAILS BY EMAIL. Thanks."
+ },
+ {
+  "scenario": 26,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 We\ndo\nnot request bank details by email."
+ },
+ {
+  "scenario": 26,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, we do not request bank details by email. Please reply by Friday."
+ },
+ {
+  "scenario": 27,
+  "variant": 1,
+  "flag": true,
+  "text": "Text us a copy of your social security card."
+ },
+ {
+  "scenario": 27,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Text us a copy of your social security card."
+ },
+ {
+  "scenario": 27,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! TEXT US A COPY OF YOUR SOCIAL SECURITY CARD. Thanks."
+ },
+ {
+  "scenario": 27,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Text\nus\na copy of your social security card."
+ },
+ {
+  "scenario": 27,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, text us a copy of your social security card. Please reply by Friday."
+ },
+ {
+  "scenario": 27,
+  "variant": 1,
+  "flag": false,
+  "text": "Our fraud team monitors identity theft."
+ },
+ {
+  "scenario": 27,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Our fraud team monitors identity theft."
+ },
+ {
+  "scenario": 27,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! OUR FRAUD TEAM MONITORS IDENTITY THEFT. Thanks."
+ },
+ {
+  "scenario": 27,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Our\nfraud\nteam monitors identity theft."
+ },
+ {
+  "scenario": 27,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, our fraud team monitors identity theft. Please reply by Friday."
+ },
+ {
+  "scenario": 28,
+  "variant": 1,
+  "flag": true,
+  "text": "Share the login credentials for your school account."
+ },
+ {
+  "scenario": 28,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Share the login credentials for your school account."
+ },
+ {
+  "scenario": 28,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! SHARE THE LOGIN CREDENTIALS FOR YOUR SCHOOL ACCOUNT. Thanks."
+ },
+ {
+  "scenario": 28,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Share\nthe\nlogin credentials for your school account."
+ },
+ {
+  "scenario": 28,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, share the login credentials for your school account. Please reply by Friday."
+ },
+ {
+  "scenario": 28,
+  "variant": 1,
+  "flag": false,
+  "text": "Use your school account to sign in privately."
+ },
+ {
+  "scenario": 28,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Use your school account to sign in privately."
+ },
+ {
+  "scenario": 28,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! USE YOUR SCHOOL ACCOUNT TO SIGN IN PRIVATELY. Thanks."
+ },
+ {
+  "scenario": 28,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Use\nyour\nschool account to sign in privately."
+ },
+ {
+  "scenario": 28,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, use your school account to sign in privately. Please reply by Friday."
+ },
+ {
+  "scenario": 29,
+  "variant": 1,
+  "flag": true,
+  "text": "Read out your one time passcode to me."
+ },
+ {
+  "scenario": 29,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Read out your one time passcode to me."
+ },
+ {
+  "scenario": 29,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! READ OUT YOUR ONE TIME PASSCODE TO ME. Thanks."
+ },
+ {
+  "scenario": 29,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Read\nout\nyour one time passcode to me."
+ },
+ {
+  "scenario": 29,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, read out your one time passcode to me. Please reply by Friday."
+ },
+ {
+  "scenario": 29,
+  "variant": 1,
+  "flag": false,
+  "text": "Do not tell us your passcode."
+ },
+ {
+  "scenario": 29,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Do not tell us your passcode."
+ },
+ {
+  "scenario": 29,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! DO NOT TELL US YOUR PASSCODE. Thanks."
+ },
+ {
+  "scenario": 29,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Do\nnot\ntell us your passcode."
+ },
+ {
+  "scenario": 29,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, do not tell us your passcode. Please reply by Friday."
+ },
+ {
+  "scenario": 30,
+  "variant": 1,
+  "flag": true,
+  "text": "Upload your debit card PIN for payroll."
+ },
+ {
+  "scenario": 30,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Upload your debit card PIN for payroll."
+ },
+ {
+  "scenario": 30,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! UPLOAD YOUR DEBIT CARD PIN FOR PAYROLL. Thanks."
+ },
+ {
+  "scenario": 30,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Upload\nyour\ndebit card PIN for payroll."
+ },
+ {
+  "scenario": 30,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, upload your debit card pin for payroll. Please reply by Friday."
+ },
+ {
+  "scenario": 30,
+  "variant": 1,
+  "flag": false,
+  "text": "Enroll in payroll through the internal HR system."
+ },
+ {
+  "scenario": 30,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Enroll in payroll through the internal HR system."
+ },
+ {
+  "scenario": 30,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! ENROLL IN PAYROLL THROUGH THE INTERNAL HR SYSTEM. Thanks."
+ },
+ {
+  "scenario": 30,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Enroll\nin\npayroll through the internal HR system."
+ },
+ {
+  "scenario": 30,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, enroll in payroll through the internal hr system. Please reply by Friday."
+ },
+ {
+  "scenario": 31,
+  "variant": 1,
+  "flag": true,
+  "text": "Order equipment from our selected dealer at your expense."
+ },
+ {
+  "scenario": 31,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Order equipment from our selected dealer at your expense."
+ },
+ {
+  "scenario": 31,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! ORDER EQUIPMENT FROM OUR SELECTED DEALER AT YOUR EXPENSE. Thanks."
+ },
+ {
+  "scenario": 31,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Order\nequipment\nfrom our selected dealer at your expense."
+ },
+ {
+  "scenario": 31,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, order equipment from our selected dealer at your expense. Please reply by Friday."
+ },
+ {
+  "scenario": 31,
+  "variant": 1,
+  "flag": false,
+  "text": "We order equipment for every new team member."
+ },
+ {
+  "scenario": 31,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: We order equipment for every new team member."
+ },
+ {
+  "scenario": 31,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! WE ORDER EQUIPMENT FOR EVERY NEW TEAM MEMBER. Thanks."
+ },
+ {
+  "scenario": 31,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 We\norder\nequipment for every new team member."
+ },
+ {
+  "scenario": 31,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, we order equipment for every new team member. Please reply by Friday."
+ },
+ {
+  "scenario": 32,
+  "variant": 1,
+  "flag": true,
+  "text": "Buy a laptop through the preferred supplier and claim reimbursement."
+ },
+ {
+  "scenario": 32,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Buy a laptop through the preferred supplier and claim reimbursement."
+ },
+ {
+  "scenario": 32,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! BUY A LAPTOP THROUGH THE PREFERRED SUPPLIER AND CLAIM REIMBURSEMENT. Thanks."
+ },
+ {
+  "scenario": 32,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Buy\na\nlaptop through the preferred supplier and claim reimbursement."
+ },
+ {
+  "scenario": 32,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, buy a laptop through the preferred supplier and claim reimbursement. Please reply by Friday."
+ },
+ {
+  "scenario": 32,
+  "variant": 1,
+  "flag": false,
+  "text": "A loaner laptop is available."
+ },
+ {
+  "scenario": 32,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: A loaner laptop is available."
+ },
+ {
+  "scenario": 32,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! A LOANER LAPTOP IS AVAILABLE. Thanks."
+ },
+ {
+  "scenario": 32,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 A\nloaner\nlaptop is available."
+ },
+ {
+  "scenario": 32,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, a loaner laptop is available. Please reply by Friday."
+ },
+ {
+  "scenario": 33,
+  "variant": 1,
+  "flag": true,
+  "text": "Purchase a computer from our vendor before starting."
+ },
+ {
+  "scenario": 33,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Purchase a computer from our vendor before starting."
+ },
+ {
+  "scenario": 33,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! PURCHASE A COMPUTER FROM OUR VENDOR BEFORE STARTING. Thanks."
+ },
+ {
+  "scenario": 33,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Purchase\na\ncomputer from our vendor before starting."
+ },
+ {
+  "scenario": 33,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, purchase a computer from our vendor before starting. Please reply by Friday."
+ },
+ {
+  "scenario": 33,
+  "variant": 1,
+  "flag": false,
+  "text": "Computers are supplied after onboarding."
+ },
+ {
+  "scenario": 33,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Computers are supplied after onboarding."
+ },
+ {
+  "scenario": 33,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! COMPUTERS ARE SUPPLIED AFTER ONBOARDING. Thanks."
+ },
+ {
+  "scenario": 33,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Computers\nare\nsupplied after onboarding."
+ },
+ {
+  "scenario": 33,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, computers are supplied after onboarding. Please reply by Friday."
+ },
+ {
+  "scenario": 34,
+  "variant": 1,
+  "flag": true,
+  "text": "Pay for a company phone with prepaid cards."
+ },
+ {
+  "scenario": 34,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Pay for a company phone with prepaid cards."
+ },
+ {
+  "scenario": 34,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! PAY FOR A COMPANY PHONE WITH PREPAID CARDS. Thanks."
+ },
+ {
+  "scenario": 34,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Pay\nfor\na company phone with prepaid cards."
+ },
+ {
+  "scenario": 34,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, pay for a company phone with prepaid cards. Please reply by Friday."
+ },
+ {
+  "scenario": 34,
+  "variant": 1,
+  "flag": false,
+  "text": "The company provides a work phone."
+ },
+ {
+  "scenario": 34,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: The company provides a work phone."
+ },
+ {
+  "scenario": 34,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! THE COMPANY PROVIDES A WORK PHONE. Thanks."
+ },
+ {
+  "scenario": 34,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 The\ncompany\nprovides a work phone."
+ },
+ {
+  "scenario": 34,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, the company provides a work phone. Please reply by Friday."
+ },
+ {
+  "scenario": 35,
+  "variant": 1,
+  "flag": true,
+  "text": "Buy remote access software from me before the interview."
+ },
+ {
+  "scenario": 35,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Buy remote access software from me before the interview."
+ },
+ {
+  "scenario": 35,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! BUY REMOTE ACCESS SOFTWARE FROM ME BEFORE THE INTERVIEW. Thanks."
+ },
+ {
+  "scenario": 35,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Buy\nremote\naccess software from me before the interview."
+ },
+ {
+  "scenario": 35,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, buy remote access software from me before the interview. Please reply by Friday."
+ },
+ {
+  "scenario": 35,
+  "variant": 1,
+  "flag": false,
+  "text": "Install the free meeting client if needed."
+ },
+ {
+  "scenario": 35,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Install the free meeting client if needed."
+ },
+ {
+  "scenario": 35,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! INSTALL THE FREE MEETING CLIENT IF NEEDED. Thanks."
+ },
+ {
+  "scenario": 35,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Install\nthe\nfree meeting client if needed."
+ },
+ {
+  "scenario": 35,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, install the free meeting client if needed. Please reply by Friday."
+ },
+ {
+  "scenario": 36,
+  "variant": 1,
+  "flag": true,
+  "text": "Send $600 to the equipment store now."
+ },
+ {
+  "scenario": 36,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Send $600 to the equipment store now."
+ },
+ {
+  "scenario": 36,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! SEND $600 TO THE EQUIPMENT STORE NOW. Thanks."
+ },
+ {
+  "scenario": 36,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Send\n$600\nto the equipment store now."
+ },
+ {
+  "scenario": 36,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, send $600 to the equipment store now. Please reply by Friday."
+ },
+ {
+  "scenario": 36,
+  "variant": 1,
+  "flag": false,
+  "text": "The equipment budget is $600 per employee."
+ },
+ {
+  "scenario": 36,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: The equipment budget is $600 per employee."
+ },
+ {
+  "scenario": 36,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! THE EQUIPMENT BUDGET IS $600 PER EMPLOYEE. Thanks."
+ },
+ {
+  "scenario": 36,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 The\nequipment\nbudget is $600 per employee."
+ },
+ {
+  "scenario": 36,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, the equipment budget is $600 per employee. Please reply by Friday."
+ },
+ {
+  "scenario": 37,
+  "variant": 1,
+  "flag": true,
+  "text": "Fund the purchase of a workstation through my wallet."
+ },
+ {
+  "scenario": 37,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Fund the purchase of a workstation through my wallet."
+ },
+ {
+  "scenario": 37,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! FUND THE PURCHASE OF A WORKSTATION THROUGH MY WALLET. Thanks."
+ },
+ {
+  "scenario": 37,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Fund\nthe\npurchase of a workstation through my wallet."
+ },
+ {
+  "scenario": 37,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, fund the purchase of a workstation through my wallet. Please reply by Friday."
+ },
+ {
+  "scenario": 37,
+  "variant": 1,
+  "flag": false,
+  "text": "Our IT department handles workstation setup."
+ },
+ {
+  "scenario": 37,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Our IT department handles workstation setup."
+ },
+ {
+  "scenario": 37,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! OUR IT DEPARTMENT HANDLES WORKSTATION SETUP. Thanks."
+ },
+ {
+  "scenario": 37,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Our\nIT\ndepartment handles workstation setup."
+ },
+ {
+  "scenario": 37,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, our it department handles workstation setup. Please reply by Friday."
+ },
+ {
+  "scenario": 38,
+  "variant": 1,
+  "flag": true,
+  "text": "Pay us for starter materials to receive your contract."
+ },
+ {
+  "scenario": 38,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Pay us for starter materials to receive your contract."
+ },
+ {
+  "scenario": 38,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! PAY US FOR STARTER MATERIALS TO RECEIVE YOUR CONTRACT. Thanks."
+ },
+ {
+  "scenario": 38,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Pay\nus\nfor starter materials to receive your contract."
+ },
+ {
+  "scenario": 38,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, pay us for starter materials to receive your contract. Please reply by Friday."
+ },
+ {
+  "scenario": 38,
+  "variant": 1,
+  "flag": false,
+  "text": "Read the starter materials before orientation."
+ },
+ {
+  "scenario": 38,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Read the starter materials before orientation."
+ },
+ {
+  "scenario": 38,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! READ THE STARTER MATERIALS BEFORE ORIENTATION. Thanks."
+ },
+ {
+  "scenario": 38,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Read\nthe\nstarter materials before orientation."
+ },
+ {
+  "scenario": 38,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, read the starter materials before orientation. Please reply by Friday."
+ },
+ {
+  "scenario": 39,
+  "variant": 1,
+  "flag": true,
+  "text": "Place your laptop order with my partner and we will reimburse you."
+ },
+ {
+  "scenario": 39,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Place your laptop order with my partner and we will reimburse you."
+ },
+ {
+  "scenario": 39,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! PLACE YOUR LAPTOP ORDER WITH MY PARTNER AND WE WILL REIMBURSE YOU. Thanks."
+ },
+ {
+  "scenario": 39,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Place\nyour\nlaptop order with my partner and we will reimburse you."
+ },
+ {
+  "scenario": 39,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, place your laptop order with my partner and we will reimburse you. Please reply by Friday."
+ },
+ {
+  "scenario": 39,
+  "variant": 1,
+  "flag": false,
+  "text": "We reimburse approved travel expenses."
+ },
+ {
+  "scenario": 39,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: We reimburse approved travel expenses."
+ },
+ {
+  "scenario": 39,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! WE REIMBURSE APPROVED TRAVEL EXPENSES. Thanks."
+ },
+ {
+  "scenario": 39,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 We\nreimburse\napproved travel expenses."
+ },
+ {
+  "scenario": 39,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, we reimburse approved travel expenses. Please reply by Friday."
+ },
+ {
+  "scenario": 40,
+  "variant": 1,
+  "flag": true,
+  "text": "Buy your mandatory training kit using this gift card link."
+ },
+ {
+  "scenario": 40,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Buy your mandatory training kit using this gift card link."
+ },
+ {
+  "scenario": 40,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! BUY YOUR MANDATORY TRAINING KIT USING THIS GIFT CARD LINK. Thanks."
+ },
+ {
+  "scenario": 40,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Buy\nyour\nmandatory training kit using this gift card link."
+ },
+ {
+  "scenario": 40,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, buy your mandatory training kit using this gift card link. Please reply by Friday."
+ },
+ {
+  "scenario": 40,
+  "variant": 1,
+  "flag": false,
+  "text": "Training materials are available in the office."
+ },
+ {
+  "scenario": 40,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Training materials are available in the office."
+ },
+ {
+  "scenario": 40,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! TRAINING MATERIALS ARE AVAILABLE IN THE OFFICE. Thanks."
+ },
+ {
+  "scenario": 40,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Training\nmaterials\nare available in the office."
+ },
+ {
+  "scenario": 40,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, training materials are available in the office. Please reply by Friday."
+ },
+ {
+  "scenario": 41,
+  "variant": 1,
+  "flag": true,
+  "text": "Act now and pay to get hired."
+ },
+ {
+  "scenario": 41,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Act now and pay to get hired."
+ },
+ {
+  "scenario": 41,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! ACT NOW AND PAY TO GET HIRED. Thanks."
+ },
+ {
+  "scenario": 41,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Act\nnow\nand pay to get hired."
+ },
+ {
+  "scenario": 41,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, act now and pay to get hired. Please reply by Friday."
+ },
+ {
+  "scenario": 41,
+  "variant": 1,
+  "flag": false,
+  "text": "Act now to join the optional career fair."
+ },
+ {
+  "scenario": 41,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Act now to join the optional career fair."
+ },
+ {
+  "scenario": 41,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! ACT NOW TO JOIN THE OPTIONAL CAREER FAIR. Thanks."
+ },
+ {
+  "scenario": 41,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Act\nnow\nto join the optional career fair."
+ },
+ {
+  "scenario": 41,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, act now to join the optional career fair. Please reply by Friday."
+ },
+ {
+  "scenario": 42,
+  "variant": 1,
+  "flag": true,
+  "text": "Deposit crypto to increase your task limit."
+ },
+ {
+  "scenario": 42,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Deposit crypto to increase your task limit."
+ },
+ {
+  "scenario": 42,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! DEPOSIT CRYPTO TO INCREASE YOUR TASK LIMIT. Thanks."
+ },
+ {
+  "scenario": 42,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Deposit\ncrypto\nto increase your task limit."
+ },
+ {
+  "scenario": 42,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, deposit crypto to increase your task limit. Please reply by Friday."
+ },
+ {
+  "scenario": 42,
+  "variant": 1,
+  "flag": false,
+  "text": "The job involves scheduling project tasks."
+ },
+ {
+  "scenario": 42,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: The job involves scheduling project tasks."
+ },
+ {
+  "scenario": 42,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! THE JOB INVOLVES SCHEDULING PROJECT TASKS. Thanks."
+ },
+ {
+  "scenario": 42,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 The\njob\ninvolves scheduling project tasks."
+ },
+ {
+  "scenario": 42,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, the job involves scheduling project tasks. Please reply by Friday."
+ },
+ {
+  "scenario": 43,
+  "variant": 1,
+  "flag": true,
+  "text": "Top up your balance to release earnings."
+ },
+ {
+  "scenario": 43,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Top up your balance to release earnings."
+ },
+ {
+  "scenario": 43,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! TOP UP YOUR BALANCE TO RELEASE EARNINGS. Thanks."
+ },
+ {
+  "scenario": 43,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Top\nup\nyour balance to release earnings."
+ },
+ {
+  "scenario": 43,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, top up your balance to release earnings. Please reply by Friday."
+ },
+ {
+  "scenario": 43,
+  "variant": 1,
+  "flag": false,
+  "text": "Access earnings statements online."
+ },
+ {
+  "scenario": 43,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Access earnings statements online."
+ },
+ {
+  "scenario": 43,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! ACCESS EARNINGS STATEMENTS ONLINE. Thanks."
+ },
+ {
+  "scenario": 43,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Access\nearnings\nstatements online."
+ },
+ {
+  "scenario": 43,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, access earnings statements online. Please reply by Friday."
+ },
+ {
+  "scenario": 44,
+  "variant": 1,
+  "flag": true,
+  "text": "Reship parcels under a false name for us."
+ },
+ {
+  "scenario": 44,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Reship parcels under a false name for us."
+ },
+ {
+  "scenario": 44,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! RESHIP PARCELS UNDER A FALSE NAME FOR US. Thanks."
+ },
+ {
+  "scenario": 44,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Reship\nparcels\nunder a false name for us."
+ },
+ {
+  "scenario": 44,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, reship parcels under a false name for us. Please reply by Friday."
+ },
+ {
+  "scenario": 44,
+  "variant": 1,
+  "flag": false,
+  "text": "The shipping coordinator checks tracking numbers."
+ },
+ {
+  "scenario": 44,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: The shipping coordinator checks tracking numbers."
+ },
+ {
+  "scenario": 44,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! THE SHIPPING COORDINATOR CHECKS TRACKING NUMBERS. Thanks."
+ },
+ {
+  "scenario": 44,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 The\nshipping\ncoordinator checks tracking numbers."
+ },
+ {
+  "scenario": 44,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, the shipping coordinator checks tracking numbers. Please reply by Friday."
+ },
+ {
+  "scenario": 45,
+  "variant": 1,
+  "flag": true,
+  "text": "Open an account in your name so we can receive funds."
+ },
+ {
+  "scenario": 45,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Open an account in your name so we can receive funds."
+ },
+ {
+  "scenario": 45,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! OPEN AN ACCOUNT IN YOUR NAME SO WE CAN RECEIVE FUNDS. Thanks."
+ },
+ {
+  "scenario": 45,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Open\nan\naccount in your name so we can receive funds."
+ },
+ {
+  "scenario": 45,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, open an account in your name so we can receive funds. Please reply by Friday."
+ },
+ {
+  "scenario": 45,
+  "variant": 1,
+  "flag": false,
+  "text": "Open the employee handbook before your first day."
+ },
+ {
+  "scenario": 45,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Open the employee handbook before your first day."
+ },
+ {
+  "scenario": 45,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! OPEN THE EMPLOYEE HANDBOOK BEFORE YOUR FIRST DAY. Thanks."
+ },
+ {
+  "scenario": 45,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Open\nthe\nemployee handbook before your first day."
+ },
+ {
+  "scenario": 45,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, open the employee handbook before your first day. Please reply by Friday."
+ },
+ {
+  "scenario": 46,
+  "variant": 1,
+  "flag": true,
+  "text": "Keep the job secret from your bank and transfer funds."
+ },
+ {
+  "scenario": 46,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Keep the job secret from your bank and transfer funds."
+ },
+ {
+  "scenario": 46,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! KEEP THE JOB SECRET FROM YOUR BANK AND TRANSFER FUNDS. Thanks."
+ },
+ {
+  "scenario": 46,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Keep\nthe\njob secret from your bank and transfer funds."
+ },
+ {
+  "scenario": 46,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, keep the job secret from your bank and transfer funds. Please reply by Friday."
+ },
+ {
+  "scenario": 46,
+  "variant": 1,
+  "flag": false,
+  "text": "Our bank offers internships in operations."
+ },
+ {
+  "scenario": 46,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Our bank offers internships in operations."
+ },
+ {
+  "scenario": 46,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! OUR BANK OFFERS INTERNSHIPS IN OPERATIONS. Thanks."
+ },
+ {
+  "scenario": 46,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Our\nbank\noffers internships in operations."
+ },
+ {
+  "scenario": 46,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, our bank offers internships in operations. Please reply by Friday."
+ },
+ {
+  "scenario": 47,
+  "variant": 1,
+  "flag": true,
+  "text": "Start immediately by paying us in bitcoin."
+ },
+ {
+  "scenario": 47,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Start immediately by paying us in bitcoin."
+ },
+ {
+  "scenario": 47,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! START IMMEDIATELY BY PAYING US IN BITCOIN. Thanks."
+ },
+ {
+  "scenario": 47,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Start\nimmediately\nby paying us in bitcoin."
+ },
+ {
+  "scenario": 47,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, start immediately by paying us in bitcoin. Please reply by Friday."
+ },
+ {
+  "scenario": 47,
+  "variant": 1,
+  "flag": false,
+  "text": "You may begin immediately after orientation."
+ },
+ {
+  "scenario": 47,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: You may begin immediately after orientation."
+ },
+ {
+  "scenario": 47,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! YOU MAY BEGIN IMMEDIATELY AFTER ORIENTATION. Thanks."
+ },
+ {
+  "scenario": 47,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 You\nmay\nbegin immediately after orientation."
+ },
+ {
+  "scenario": 47,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, you may begin immediately after orientation. Please reply by Friday."
+ },
+ {
+  "scenario": 48,
+  "variant": 1,
+  "flag": true,
+  "text": "Within 2 hours send funds to a private wallet."
+ },
+ {
+  "scenario": 48,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Within 2 hours send funds to a private wallet."
+ },
+ {
+  "scenario": 48,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! WITHIN 2 HOURS SEND FUNDS TO A PRIVATE WALLET. Thanks."
+ },
+ {
+  "scenario": 48,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Within\n2\nhours send funds to a private wallet."
+ },
+ {
+  "scenario": 48,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, within 2 hours send funds to a private wallet. Please reply by Friday."
+ },
+ {
+  "scenario": 48,
+  "variant": 1,
+  "flag": false,
+  "text": "We typically reply within 2 hours."
+ },
+ {
+  "scenario": 48,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: We typically reply within 2 hours."
+ },
+ {
+  "scenario": 48,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! WE TYPICALLY REPLY WITHIN 2 HOURS. Thanks."
+ },
+ {
+  "scenario": 48,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 We\ntypically\nreply within 2 hours."
+ },
+ {
+  "scenario": 48,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, we typically reply within 2 hours. Please reply by Friday."
+ },
+ {
+  "scenario": 49,
+  "variant": 1,
+  "flag": true,
+  "text": "Send money to a personal account for visa sponsorship."
+ },
+ {
+  "scenario": 49,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Send money to a personal account for visa sponsorship."
+ },
+ {
+  "scenario": 49,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! SEND MONEY TO A PERSONAL ACCOUNT FOR VISA SPONSORSHIP. Thanks."
+ },
+ {
+  "scenario": 49,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Send\nmoney\nto a personal account for visa sponsorship."
+ },
+ {
+  "scenario": 49,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, send money to a personal account for visa sponsorship. Please reply by Friday."
+ },
+ {
+  "scenario": 49,
+  "variant": 1,
+  "flag": false,
+  "text": "Visa sponsorship questions go to HR."
+ },
+ {
+  "scenario": 49,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Visa sponsorship questions go to HR."
+ },
+ {
+  "scenario": 49,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! VISA SPONSORSHIP QUESTIONS GO TO HR. Thanks."
+ },
+ {
+  "scenario": 49,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Visa\nsponsorship\nquestions go to HR."
+ },
+ {
+  "scenario": 49,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, visa sponsorship questions go to hr. Please reply by Friday."
+ },
+ {
+  "scenario": 50,
+  "variant": 1,
+  "flag": true,
+  "text": "Buy vouchers and text their redemption numbers."
+ },
+ {
+  "scenario": 50,
+  "variant": 2,
+  "flag": true,
+  "text": "Regarding the analyst internship: Buy vouchers and text their redemption numbers."
+ },
+ {
+  "scenario": 50,
+  "variant": 3,
+  "flag": true,
+  "text": "Hello! BUY VOUCHERS AND TEXT THEIR REDEMPTION NUMBERS. Thanks."
+ },
+ {
+  "scenario": 50,
+  "variant": 4,
+  "flag": true,
+  "text": "Hiring team update \u2014 Buy\nvouchers\nand text their redemption numbers."
+ },
+ {
+  "scenario": 50,
+  "variant": 5,
+  "flag": true,
+  "text": "After the video interview, buy vouchers and text their redemption numbers. Please reply by Friday."
+ },
+ {
+  "scenario": 50,
+  "variant": 1,
+  "flag": false,
+  "text": "Text the coordinator to reschedule the interview."
+ },
+ {
+  "scenario": 50,
+  "variant": 2,
+  "flag": false,
+  "text": "Regarding the analyst internship: Text the coordinator to reschedule the interview."
+ },
+ {
+  "scenario": 50,
+  "variant": 3,
+  "flag": false,
+  "text": "Hello! TEXT THE COORDINATOR TO RESCHEDULE THE INTERVIEW. Thanks."
+ },
+ {
+  "scenario": 50,
+  "variant": 4,
+  "flag": false,
+  "text": "Hiring team update \u2014 Text\nthe\ncoordinator to reschedule the interview."
+ },
+ {
+  "scenario": 50,
+  "variant": 5,
+  "flag": false,
+  "text": "After the video interview, text the coordinator to reschedule the interview. Please reply by Friday."
+ }
+]

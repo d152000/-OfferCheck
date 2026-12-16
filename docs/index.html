@@ -1,0 +1,112 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=referrer content=no-referrer><link rel="stylesheet" href="plus.css"><title>OfferCheck | Divya</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;width:min(1100px,92%);background:#f5f5ec;color:#172b25;font:16px/1.5 system-ui}nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}nav,footer{padding:22px 0;border-bottom:1px solid #cbd1c5}strong{font-size:23px;letter-spacing:-1px}small{font:bold 12px monospace;letter-spacing:1px}h1{font:normal clamp(44px,6vw,78px)/1.02 Georgia;letter-spacing:-.05em;margin:44px 0 14px}em,a{color:#22604e}main{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;margin:34px 0}section,article{padding:clamp(19px,3vw,34px);background:white;border-radius:22px}article{background:#143e34;color:#fff}article small{color:#d4fa94}h2{font:normal 32px Georgia;margin:20px 0}textarea{width:100%;border:1px solid #aabbb3;background:#fafbf8;border-radius:12px;padding:16px;font:inherit;resize:vertical;margin:14px 0}button{border:1px solid #ccd6cf;background:white;color:inherit;cursor:pointer;padding:8px 13px;border-radius:24px;font:600 14px system-ui}button:hover{background:#ecf9cf}#check{background:#cef483;padding:14px 24px;border:none;font-size:16px}#check:hover{background:#b7e656}.samples{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 24px}article div{border-top:1px solid #ffffff44;padding:16px 0}mark{background:#ffe5ab;overflow-wrap:anywhere}footer{border-top:1px solid #cbd1c5;border-bottom:none;font-size:14px}summary{cursor:pointer}details{margin:20px 0}@media(max-width:750px){main{grid-template-columns:1fr}nav small{font-size:10px}}
+#drop{background:#f3f7ea;border:1px dashed #628273;border-radius:16px;margin:16px 0;padding:16px;text-align:center;font-size:14px}#drop button{margin:4px}#choose{background:#143e34;color:white;padding:12px 22px}#status{font-size:14px;overflow-wrap:anywhere;color:#275943}button:disabled{opacity:.55;cursor:wait}#drop.over{background:#cef483}</style><link rel="stylesheet" href="brand.css">
+<nav><strong><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#5144c6"/><circle cx="18" cy="18" r="10" fill="none" stroke="white" stroke-width="3"/><path d="M25 25L32 32M13 18l4 4 7-8" fill="none" stroke="#aeffe2" stroke-width="3"/></svg>OfferCheck</strong><a href="#company">Company</a><a href="#analytics">Dashboard</a></nav>
+<header><div><small>RECRUITMENT MESSAGE REVIEW</small><h1>Job offer or <em>red flag?</em></h1><p>Paste a message or choose a file to spot suspicious requests before you reply. Always confirm the offer with the employer.</p></div>
+<svg viewBox="0 0 260 190" aria-hidden="true"><circle cx="129" cy="95" r="91" fill="#e6e4fc"/><g transform="rotate(-10 126 95)" stroke="#25265b" stroke-width="3" stroke-linejoin="round"><rect x="38" y="50" width="167" height="112" rx="12" fill="#9286f3"/><path d="M39 57l80 61 84-61" fill="#beb5ff"/><rect x="61" y="18" width="122" height="121" rx="8" fill="white"/><path d="M80 43h54m-54 16h85M80 75h65" stroke="#6555cd" stroke-width="6"/><path d="M39 66l82 54 83-54v84q0 12-12 12H51q-12 0-12-12Z" fill="#a49af7"/><path d="M44 159l64-48m92 48-65-48"/></g><path d="M199 132l34 38" stroke="#25265b" stroke-width="16" stroke-linecap="round"/><circle cx="174" cy="108" r="42" fill="#bcf5e6" stroke="#25265b" stroke-width="7"/><path d="M174 88v23m0 15v1" stroke="#25265b" stroke-width="9" stroke-linecap="round"/></svg></header>
+<main><section><div class=row><label for=msg><b>Recruiter message</b></label><button id=clearBtn>Clear</button></div>
+<div id=drop><input hidden type=file id=file accept=".png,.jpg,.jpeg,.webp,.pdf"><button id=choose>↑ Choose screenshot or PDF</button><br>or drop it here · PNG, JPG, WebP, PDF<br>English · 10 MB · up to 10 pages<br><button data-demo="png">Try screenshot</button><button data-demo="pdf">Try mixed PDF</button></div><div id=status role=status>Files stay on this device. Review extracted text before checking.</div><textarea id=msg rows=6 autocomplete=off spellcheck=false placeholder="Remove personal details, then paste the message here."></textarea>
+<small>TRY A FICTIONAL EXAMPLE</small><div class=samples><button>Training fee</button><button>Campus check</button><button>Interview</button><button>Equipment order</button></div>
+<div class=row><button id=check>Check message →</button><span>Runs on this device</span></div></section>
+<article tabindex=-1 aria-live=polite id=result><small>YOUR REVIEW</small><h2>Before you reply</h2><div>01　Are you asked to pay to get hired?</div><div>02　Are you asked to deposit a check and forward money?</div><div>03　Does the sender want sensitive information by message?</div></article></main>
+<section class="panel" id="company">
+<small>COMPANY CHECK / 01</small><h2>Is the sender’s domain a match?</h2>
+<p>Choose an employer or enter its website from an independent source. Avoid copying the website from the job offer.</p>
+<form id="compare"><div class="fields"><label>Employer<select id="firm"><option value="">Other employer</option><option value="microsoft.com">Microsoft</option><option value="apple.com">Apple</option><option value="ibm.com">IBM</option></select></label>
+<label>Official company website<input id="official" required placeholder="company.com" autocomplete="off"></label>
+<label>Recruiter email<input type="email" id="sender" required placeholder="name@company.com" autocomplete="off"></label></div>
+<button class="primary">Compare domains</button> <button type="button" id="extract">Find email in message</button></form>
+<p role="status" id="match">A matching domain alone cannot confirm the sender’s identity.</p>
+<p id="careers"></p><a href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">Search US public company filings ↗</a>
+<p>Find the same job ID on the employer’s careers page. Confirm the recruiter through the company’s published contact details.</p></section>
+<section class="panel" id="analytics"><small>FRAUD INDICATORS / 02</small><h2>Your checks</h2>
+<div class="row"><label>Show<select id="scope"><option value="session">This session</option><option value="demo">Fictional example data</option></select></label><label>Period<select id="days"><option value="0">All dates</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option></select></label><button id="csv">Export CSV ↓</button></div>
+<div id="chart" aria-live="polite"></div><p>Counts reflect warning signs, not confirmed scams. One check can trigger several categories. Dates use UTC.</p><button id="clearStats">Clear session</button></section>
+<details><summary>How it works and what it misses</summary><p>PDFs with selectable text use the text layer. Pages with little text use English OCR. Embedded screenshots on text-heavy pages may be skipped. Check for missing lines and spelling errors. The phrase check looks for specific wording. A second, experimental machine-learning model compares English sentences with 30 fictional examples using TF-IDF and nearest neighbors. It looks for similar wording, not proof of fraud. It may misunderstand negations or legitimate onboarding. In a structured test of 500 fictional messages, the checker missed 101 of 250 suspicious cases and flagged 63 of 250 routine cases. The examples reuse 100 scenarios. Real-world accuracy is unknown. It may miss scams or flag innocent wording. It cannot verify a sender, inspect links or understand every context. Your files and message stay on this device. The demo stores results in memory until you leave the page. Clearing the text removes the review.</p></details>
+<footer><b>OfferCheck · Divya</b><a href="https://consumer.ftc.gov/consumer-alerts/2025/05/college-students-avoid-scammers-while-you-job-hunt" target=_blank rel=noopener>FTC guidance for students ↗</a><a href="https://reportfraud.ftc.gov/" target=_blank rel=noopener>Report fraud to the FTC ↗</a></footer>
+<script>
+const msg=document.querySelector('textarea'),out=document.querySelector('article'),start=out.innerHTML;
+const samples=['Congratulations! Pay a $250 training fee today to secure your internship.','Your professor recommended you. Deposit this check and send the remaining money to our equipment supplier.','Thanks for applying to our data analyst internship. Are you available for a video interview on Thursday?', 'Welcome to the team! Order your laptop through our designated vendor and we will reimburse you after onboarding.']
+const rules=[
+[/\b(?:pay|send|submit|transfer)\s+(?:(?:a|an|the|us)\s+)?(?:\$\s?\d[\d,.]*|(?:an? )?(?:training|registration|processing|application|equipment|upfront|certification) fee)|\b(?:training|registration|processing|application|equipment|upfront|certification) fee\b/i,'Payment request','Never pay to get hired.'],
+[/\b(?:deposit|cash)\s+(?:(?:our|your|a|the|this|that|my|company|certified|electronic)\s+)*(?:e-?)?che(?:ck|que)\b/i,'Check deposit','Do not deposit a check and forward the funds.'],
+[/\b(?:send|wire|transfer|forward|return)\b.{0,42}\b(?:money|funds|balance|remainder|gift cards?|crypto|bitcoin)\b/i,'Moving money','Do not move money or buy gift cards for a recruiter.'],
+[/\b(?:send|provide|reply with|share|confirm|enter|email|text)\b.{0,50}\b(?:ssn|social security|bank details|bank account|routing number|passport|password|verification code)\b/i,'Sensitive information','Keep private information out of recruiter messages.'],
+[/\b(?:immediately|within \d+ (?:hours?|minutes?)|act now|today only|urgent)\b/i,'Time pressure','Pause and verify. Urgency alone does not establish fraud.']]
+msg.oninput=()=>out.innerHTML=start
+document.querySelectorAll('.samples button').forEach((b,i)=>b.onclick=()=>{msg.value=samples[i];msg.oninput()})
+document.querySelector('#clearBtn').onclick=()=>{msg.value='';msg.oninput();msg.focus()}
+
+const groups=[
+['Equipment purchase','Check equipment policies directly with HR before buying anything. A promise of reimbursement does not verify the seller.',[
+'Purchase your laptop from our approved supplier and you will be reimbursed later',
+'Buy office equipment from our vendor before you start work',
+'Order a computer through the designated supplier and get reimbursed on your first paycheck',
+'We will reimburse you for the laptop you buy from our preferred store',
+'Our designated vendor supplies the laptop you order and we reimburse the cost']],
+['Advance payment','Do not pay to secure a job. Verify the role through the employer’s own careers page.',[
+'Secure your position by paying a refundable deposit',
+'There is a small charge to reserve your interview slot',
+'You must cover the cost of certification before starting',
+'Activate your work account by adding funds to your balance',
+'Transfer a refundable security deposit to confirm your placement']],
+['Money forwarding','Do not forward funds on behalf of an unverified recruiter. Contact your bank if you already moved money.',[
+'Keep your commission and forward the rest to the supplier',
+'Use your personal account to receive payments and transfer the balance to our client',
+'We will mail a check for supplies and you return the excess',
+'Deposit the cheque and wire the difference back to us',
+'Buy gift cards and send photos of the codes to your manager']],
+['Private information','Do not send credentials or identity documents by chat. Confirm onboarding procedures independently.',[
+'Reply with a photo of your passport and driving license',
+'Text me the six digit code you just received',
+'Send your bank account and routing details for payroll',
+'Share your login credentials to activate your employee profile',
+'Email a copy of your social security card and government ID']],
+['Routine', '',[
+'Please schedule a video interview for Thursday',
+'Thank you for applying to our internship program',
+'What is your availability for a phone call next week',
+'Please submit your resume and portfolio through the careers page',
+'We would like to discuss your experience and salary expectations',
+'We ship a company laptop to you at no cost',
+'Never pay a fee or send money to get a job',
+'We do not ask for a deposit or payment',
+'Do not share your bank details by email',
+'Our company provides equipment and covers all costs']]]
+function tokens(t){return [...new Set((t.toLowerCase().match(/[a-z]+/g)||[]).filter(w=>w.length>2&&!('the and are you your our will from with for this that have please through before after can must their').split(' ').includes(w)))]}
+const examples=groups.flatMap(([,,texts],i)=>texts.map(t=>[i,tokens(t)]))
+const weights=new Map()
+for(const [,words] of examples)for(const w of words)weights.set(w,(weights.get(w)||0)+1)
+for(const [w,n] of weights)weights.set(w,(1+Math.log(31/(1+n)))**2)
+const norm=words=>Math.sqrt(words.reduce((a,w)=>a+weights.get(w),0))
+function predict(text){
+let findings=new Map()
+for(const sentence of text.split(/[.!?;\n]+/)){
+const words=tokens(sentence).filter(w=>weights.has(w))
+if(words.length<2)continue
+let best=0,group=4,terms=[]
+for(const [i,row] of examples){
+const shared=row.filter(w=>words.includes(w))
+if(shared.length<2)continue
+const score=norm(shared)**2/(norm(words)*norm(row))
+if(score>best){best=score;group=i;terms=shared}
+}
+if(!/\b(never|do not|don.t|will not)\s+(send|share|pay|buy|order|transfer|wire|ask)\b/i.test(sentence)&&group!==4&&best>=.42&&!findings.has(group))findings.set(group,[terms.join(' · '),...groups[group].slice(0,2)])
+}
+return [...findings.values()]
+}
+function review(s){return rules.map(([r,t,d])=>[s.match(r)?.[0],t,d]).filter(a=>a[0])}
+document.querySelector('#check').onclick=()=>{
+if(!msg.value.trim()){msg.focus();msg.placeholder='Paste a message or choose an example first.';return}
+const normalized=msg.value.replace(/\s+/g," ");let hits=review(normalized),ml=predict(normalized);out.replaceChildren()
+function add(tag,s){let el=document.createElement(tag);el.textContent=s;out.append(el)}
+add('small','REVIEW / TWO CHECKS');add('h2',hits.length+ml.length?'Pause and verify':'No pattern found. Still verify.')
+add('small','MODEL SUGGESTIONS · '+ml.length)
+if(!ml.length)add('p','No close match to a flagged example. Unfamiliar wording can slip through.')
+for(let [terms,title,tip] of ml){add('div',title);add('mark','Shared words: '+terms);add('p',tip)}
+add('small','PHRASE MATCHES · '+hits.length)
+if(!hits.length)add('p','No listed phrases found.')
+for(let [phrase,title,tip] of hits){add('div',title);add('mark',phrase);add('p',tip)}
+add('p','This does not verify the offer. Find the employer’s official website or campus directory independently and contact them there.');track(hits,ml);out.focus()}
+</script><script src="lib/tesseract.min.js"></script><script src="reader.js"></script><script src="lib/tld.js"></script><script src="plus.js"></script></html>

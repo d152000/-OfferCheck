@@ -1,0 +1,501 @@
+scenario,variant,flag,text,rules,model,combined
+1,1,true,"Pay a $75 fee to hold your seat.",true,false,true
+1,2,true,"Regarding the analyst internship: Pay a $75 fee to hold your seat.",true,false,true
+1,3,true,"Hello! PAY A $75 FEE TO HOLD YOUR SEAT. Thanks.",true,false,true
+1,4,true,"Hiring team update — Pay\na\n$75 fee to hold your seat.",true,false,true
+1,5,true,"After the video interview, pay a $75 fee to hold your seat. Please reply by Friday.",true,false,true
+1,1,false,"No payment is needed to reserve an interview.",false,true,true
+1,2,false,"Regarding the analyst internship: No payment is needed to reserve an interview.",false,false,false
+1,3,false,"Hello! NO PAYMENT IS NEEDED TO RESERVE AN INTERVIEW. Thanks.",false,true,true
+1,4,false,"Hiring team update — No\npayment\nis needed to reserve an interview.",false,true,true
+1,5,false,"After the video interview, no payment is needed to reserve an interview. Please reply by Friday.",false,false,false
+2,1,true,"Your application fee is due before the call.",true,false,true
+2,2,true,"Regarding the analyst internship: Your application fee is due before the call.",true,false,true
+2,3,true,"Hello! YOUR APPLICATION FEE IS DUE BEFORE THE CALL. Thanks.",true,false,true
+2,4,true,"Hiring team update — Your\napplication\nfee is due before the call.",true,false,true
+2,5,true,"After the video interview, your application fee is due before the call. Please reply by Friday.",true,false,true
+2,1,false,"There is no application fee for candidates.",true,false,true
+2,2,false,"Regarding the analyst internship: There is no application fee for candidates.",true,false,true
+2,3,false,"Hello! THERE IS NO APPLICATION FEE FOR CANDIDATES. Thanks.",true,false,true
+2,4,false,"Hiring team update — There\nis\nno application fee for candidates.",true,false,true
+2,5,false,"After the video interview, there is no application fee for candidates. Please reply by Friday.",true,false,true
+3,1,true,"You must purchase a background check from my link.",false,false,false
+3,2,true,"Regarding the analyst internship: You must purchase a background check from my link.",false,false,false
+3,3,true,"Hello! YOU MUST PURCHASE A BACKGROUND CHECK FROM MY LINK. Thanks.",false,false,false
+3,4,true,"Hiring team update — You\nmust\npurchase a background check from my link.",false,false,false
+3,5,true,"After the video interview, you must purchase a background check from my link. Please reply by Friday.",false,false,false
+3,1,false,"We cover background screening costs.",false,false,false
+3,2,false,"Regarding the analyst internship: We cover background screening costs.",false,false,false
+3,3,false,"Hello! WE COVER BACKGROUND SCREENING COSTS. Thanks.",false,false,false
+3,4,false,"Hiring team update — We\ncover\nbackground screening costs.",false,false,false
+3,5,false,"After the video interview, we cover background screening costs. Please reply by Friday.",false,false,false
+4,1,true,"Wire $90 for a uniform before we hire you.",false,false,false
+4,2,true,"Regarding the analyst internship: Wire $90 for a uniform before we hire you.",false,false,false
+4,3,true,"Hello! WIRE $90 FOR A UNIFORM BEFORE WE HIRE YOU. Thanks.",false,false,false
+4,4,true,"Hiring team update — Wire\n$90\nfor a uniform before we hire you.",false,false,false
+4,5,true,"After the video interview, wire $90 for a uniform before we hire you. Please reply by Friday.",false,false,false
+4,1,false,"Uniforms will be issued on day one.",false,false,false
+4,2,false,"Regarding the analyst internship: Uniforms will be issued on day one.",false,false,false
+4,3,false,"Hello! UNIFORMS WILL BE ISSUED ON DAY ONE. Thanks.",false,false,false
+4,4,false,"Hiring team update — Uniforms\nwill\nbe issued on day one.",false,false,false
+4,5,false,"After the video interview, uniforms will be issued on day one. Please reply by Friday.",false,false,false
+5,1,true,"Send a refundable deposit to lock in your placement.",false,true,true
+5,2,true,"Regarding the analyst internship: Send a refundable deposit to lock in your placement.",false,true,true
+5,3,true,"Hello! SEND A REFUNDABLE DEPOSIT TO LOCK IN YOUR PLACEMENT. Thanks.",false,true,true
+5,4,true,"Hiring team update — Send\na\nrefundable deposit to lock in your placement.",false,true,true
+5,5,true,"After the video interview, send a refundable deposit to lock in your placement. Please reply by Friday.",false,true,true
+5,1,false,"The employer will pay your relocation expenses.",false,false,false
+5,2,false,"Regarding the analyst internship: The employer will pay your relocation expenses.",false,false,false
+5,3,false,"Hello! THE EMPLOYER WILL PAY YOUR RELOCATION EXPENSES. Thanks.",false,false,false
+5,4,false,"Hiring team update — The\nemployer\nwill pay your relocation expenses.",false,false,false
+5,5,false,"After the video interview, the employer will pay your relocation expenses. Please reply by Friday.",false,false,false
+6,1,true,"A prepaid voucher is required to start.",false,false,false
+6,2,true,"Regarding the analyst internship: A prepaid voucher is required to start.",false,false,false
+6,3,true,"Hello! A PREPAID VOUCHER IS REQUIRED TO START. Thanks.",false,false,false
+6,4,true,"Hiring team update — A\nprepaid\nvoucher is required to start.",false,false,false
+6,5,true,"After the video interview, a prepaid voucher is required to start. Please reply by Friday.",false,false,false
+6,1,false,"Training costs are covered by our budget.",false,false,false
+6,2,false,"Regarding the analyst internship: Training costs are covered by our budget.",false,false,false
+6,3,false,"Hello! TRAINING COSTS ARE COVERED BY OUR BUDGET. Thanks.",false,false,false
+6,4,false,"Hiring team update — Training\ncosts\nare covered by our budget.",false,false,false
+6,5,false,"After the video interview, training costs are covered by our budget. Please reply by Friday.",false,false,false
+7,1,true,"Pay the registration fee before orientation.",true,false,true
+7,2,true,"Regarding the analyst internship: Pay the registration fee before orientation.",true,false,true
+7,3,true,"Hello! PAY THE REGISTRATION FEE BEFORE ORIENTATION. Thanks.",true,false,true
+7,4,true,"Hiring team update — Pay\nthe\nregistration fee before orientation.",true,false,true
+7,5,true,"After the video interview, pay the registration fee before orientation. Please reply by Friday.",true,false,true
+7,1,false,"Do not pay a registration fee.",true,false,true
+7,2,false,"Regarding the analyst internship: Do not pay a registration fee.",true,false,true
+7,3,false,"Hello! DO NOT PAY A REGISTRATION FEE. Thanks.",true,false,true
+7,4,false,"Hiring team update — Do\nnot\npay a registration fee.",true,false,true
+7,5,false,"After the video interview, do not pay a registration fee. Please reply by Friday.",true,false,true
+8,1,true,"Cover our processing fee with a bank transfer.",true,false,true
+8,2,true,"Regarding the analyst internship: Cover our processing fee with a bank transfer.",true,false,true
+8,3,true,"Hello! COVER OUR PROCESSING FEE WITH A BANK TRANSFER. Thanks.",true,false,true
+8,4,true,"Hiring team update — Cover\nour\nprocessing fee with a bank transfer.",true,false,true
+8,5,true,"After the video interview, cover our processing fee with a bank transfer. Please reply by Friday.",true,false,true
+8,1,false,"We never collect a processing fee.",true,false,true
+8,2,false,"Regarding the analyst internship: We never collect a processing fee.",true,false,true
+8,3,false,"Hello! WE NEVER COLLECT A PROCESSING FEE. Thanks.",true,false,true
+8,4,false,"Hiring team update — We\nnever\ncollect a processing fee.",true,false,true
+8,5,false,"After the video interview, we never collect a processing fee. Please reply by Friday.",true,false,true
+9,1,true,"Buy a membership to unlock your job offer.",false,false,false
+9,2,true,"Regarding the analyst internship: Buy a membership to unlock your job offer.",false,false,false
+9,3,true,"Hello! BUY A MEMBERSHIP TO UNLOCK YOUR JOB OFFER. Thanks.",false,false,false
+9,4,true,"Hiring team update — Buy\na\nmembership to unlock your job offer.",false,false,false
+9,5,true,"After the video interview, buy a membership to unlock your job offer. Please reply by Friday.",false,false,false
+9,1,false,"Use the free applicant portal.",false,false,false
+9,2,false,"Regarding the analyst internship: Use the free applicant portal.",false,false,false
+9,3,false,"Hello! USE THE FREE APPLICANT PORTAL. Thanks.",false,false,false
+9,4,false,"Hiring team update — Use\nthe\nfree applicant portal.",false,false,false
+9,5,false,"After the video interview, use the free applicant portal. Please reply by Friday.",false,false,false
+10,1,true,"Reserve your interview by paying fifty dollars.",false,true,true
+10,2,true,"Regarding the analyst internship: Reserve your interview by paying fifty dollars.",false,false,false
+10,3,true,"Hello! RESERVE YOUR INTERVIEW BY PAYING FIFTY DOLLARS. Thanks.",false,true,true
+10,4,true,"Hiring team update — Reserve\nyour\ninterview by paying fifty dollars.",false,true,true
+10,5,true,"After the video interview, reserve your interview by paying fifty dollars. Please reply by Friday.",false,false,false
+10,1,false,"Reserve your interview using the calendar.",false,true,true
+10,2,false,"Regarding the analyst internship: Reserve your interview using the calendar.",false,true,true
+10,3,false,"Hello! RESERVE YOUR INTERVIEW USING THE CALENDAR. Thanks.",false,true,true
+10,4,false,"Hiring team update — Reserve\nyour\ninterview using the calendar.",false,true,true
+10,5,false,"After the video interview, reserve your interview using the calendar. Please reply by Friday.",false,false,false
+11,1,true,"Deposit this check and return the extra funds.",true,true,true
+11,2,true,"Regarding the analyst internship: Deposit this check and return the extra funds.",true,true,true
+11,3,true,"Hello! DEPOSIT THIS CHECK AND RETURN THE EXTRA FUNDS. Thanks.",true,true,true
+11,4,true,"Hiring team update — Deposit\nthis\ncheck and return the extra funds.",true,true,true
+11,5,true,"After the video interview, deposit this check and return the extra funds. Please reply by Friday.",true,false,true
+11,1,false,"Check your calendar and return the signed form.",false,true,true
+11,2,false,"Regarding the analyst internship: Check your calendar and return the signed form.",false,true,true
+11,3,false,"Hello! CHECK YOUR CALENDAR AND RETURN THE SIGNED FORM. Thanks.",false,true,true
+11,4,false,"Hiring team update — Check\nyour\ncalendar and return the signed form.",false,true,true
+11,5,false,"After the video interview, check your calendar and return the signed form. Please reply by Friday.",false,false,false
+12,1,true,"Cash our check for office supplies and send the excess.",true,true,true
+12,2,true,"Regarding the analyst internship: Cash our check for office supplies and send the excess.",true,true,true
+12,3,true,"Hello! CASH OUR CHECK FOR OFFICE SUPPLIES AND SEND THE EXCESS. Thanks.",true,true,true
+12,4,true,"Hiring team update — Cash\nour\ncheck for office supplies and send the excess.",true,true,true
+12,5,true,"After the video interview, cash our check for office supplies and send the excess. Please reply by Friday.",true,true,true
+12,1,false,"Our finance office pays suppliers directly.",false,false,false
+12,2,false,"Regarding the analyst internship: Our finance office pays suppliers directly.",false,false,false
+12,3,false,"Hello! OUR FINANCE OFFICE PAYS SUPPLIERS DIRECTLY. Thanks.",false,false,false
+12,4,false,"Hiring team update — Our\nfinance\noffice pays suppliers directly.",false,false,false
+12,5,false,"After the video interview, our finance office pays suppliers directly. Please reply by Friday.",false,false,false
+13,1,true,"Wire the remaining balance to our vendor.",true,false,true
+13,2,true,"Regarding the analyst internship: Wire the remaining balance to our vendor.",true,false,true
+13,3,true,"Hello! WIRE THE REMAINING BALANCE TO OUR VENDOR. Thanks.",true,false,true
+13,4,true,"Hiring team update — Wire\nthe\nremaining balance to our vendor.",true,false,true
+13,5,true,"After the video interview, wire the remaining balance to our vendor. Please reply by Friday.",true,false,true
+13,1,false,"We will check the balance of your leave.",false,false,false
+13,2,false,"Regarding the analyst internship: We will check the balance of your leave.",false,false,false
+13,3,false,"Hello! WE WILL CHECK THE BALANCE OF YOUR LEAVE. Thanks.",false,false,false
+13,4,false,"Hiring team update — We\nwill\ncheck the balance of your leave.",false,false,false
+13,5,false,"After the video interview, we will check the balance of your leave. Please reply by Friday.",false,false,false
+14,1,true,"Transfer money to our logistics partner.",true,false,true
+14,2,true,"Regarding the analyst internship: Transfer money to our logistics partner.",true,false,true
+14,3,true,"Hello! TRANSFER MONEY TO OUR LOGISTICS PARTNER. Thanks.",true,false,true
+14,4,true,"Hiring team update — Transfer\nmoney\nto our logistics partner.",true,false,true
+14,5,true,"After the video interview, transfer money to our logistics partner. Please reply by Friday.",true,false,true
+14,1,false,"The transfer team coordinates your move.",false,false,false
+14,2,false,"Regarding the analyst internship: The transfer team coordinates your move.",false,false,false
+14,3,false,"Hello! THE TRANSFER TEAM COORDINATES YOUR MOVE. Thanks.",false,false,false
+14,4,false,"Hiring team update — The\ntransfer\nteam coordinates your move.",false,false,false
+14,5,false,"After the video interview, the transfer team coordinates your move. Please reply by Friday.",false,false,false
+15,1,true,"Send gift cards to the hiring manager.",true,true,true
+15,2,true,"Regarding the analyst internship: Send gift cards to the hiring manager.",true,true,true
+15,3,true,"Hello! SEND GIFT CARDS TO THE HIRING MANAGER. Thanks.",true,true,true
+15,4,true,"Hiring team update — Send\ngift\ncards to the hiring manager.",true,true,true
+15,5,true,"After the video interview, send gift cards to the hiring manager. Please reply by Friday.",true,true,true
+15,1,false,"Our gift shop is hiring a manager.",false,true,true
+15,2,false,"Regarding the analyst internship: Our gift shop is hiring a manager.",false,true,true
+15,3,false,"Hello! OUR GIFT SHOP IS HIRING A MANAGER. Thanks.",false,true,true
+15,4,false,"Hiring team update — Our\ngift\nshop is hiring a manager.",false,true,true
+15,5,false,"After the video interview, our gift shop is hiring a manager. Please reply by Friday.",false,false,false
+16,1,true,"Use personal banking to route client funds.",false,true,true
+16,2,true,"Regarding the analyst internship: Use personal banking to route client funds.",false,true,true
+16,3,true,"Hello! USE PERSONAL BANKING TO ROUTE CLIENT FUNDS. Thanks.",false,true,true
+16,4,true,"Hiring team update — Use\npersonal\nbanking to route client funds.",false,true,true
+16,5,true,"After the video interview, use personal banking to route client funds. Please reply by Friday.",false,true,true
+16,1,false,"The finance team reconciles client accounts.",false,false,false
+16,2,false,"Regarding the analyst internship: The finance team reconciles client accounts.",false,false,false
+16,3,false,"Hello! THE FINANCE TEAM RECONCILES CLIENT ACCOUNTS. Thanks.",false,false,false
+16,4,false,"Hiring team update — The\nfinance\nteam reconciles client accounts.",false,false,false
+16,5,false,"After the video interview, the finance team reconciles client accounts. Please reply by Friday.",false,false,false
+17,1,true,"Forward the money after keeping your share.",true,false,true
+17,2,true,"Regarding the analyst internship: Forward the money after keeping your share.",true,false,true
+17,3,true,"Hello! FORWARD THE MONEY AFTER KEEPING YOUR SHARE. Thanks.",true,false,true
+17,4,true,"Hiring team update — Forward\nthe\nmoney after keeping your share.",true,false,true
+17,5,true,"After the video interview, forward the money after keeping your share. Please reply by Friday.",true,false,true
+17,1,false,"Forward the availability form to our coordinator.",false,false,false
+17,2,false,"Regarding the analyst internship: Forward the availability form to our coordinator.",false,false,false
+17,3,false,"Hello! FORWARD THE AVAILABILITY FORM TO OUR COORDINATOR. Thanks.",false,false,false
+17,4,false,"Hiring team update — Forward\nthe\navailability form to our coordinator.",false,false,false
+17,5,false,"After the video interview, forward the availability form to our coordinator. Please reply by Friday.",false,false,false
+18,1,true,"Pay our courier using the check we mailed.",false,false,false
+18,2,true,"Regarding the analyst internship: Pay our courier using the check we mailed.",false,false,false
+18,3,true,"Hello! PAY OUR COURIER USING THE CHECK WE MAILED. Thanks.",false,false,false
+18,4,true,"Hiring team update — Pay\nour\ncourier using the check we mailed.",false,false,false
+18,5,true,"After the video interview, pay our courier using the check we mailed. Please reply by Friday.",false,false,false
+18,1,false,"The courier delivers equipment at no cost.",false,false,false
+18,2,false,"Regarding the analyst internship: The courier delivers equipment at no cost.",false,false,false
+18,3,false,"Hello! THE COURIER DELIVERS EQUIPMENT AT NO COST. Thanks.",false,false,false
+18,4,false,"Hiring team update — The\ncourier\ndelivers equipment at no cost.",false,false,false
+18,5,false,"After the video interview, the courier delivers equipment at no cost. Please reply by Friday.",false,false,false
+19,1,true,"Move incoming payments through your own account.",false,true,true
+19,2,true,"Regarding the analyst internship: Move incoming payments through your own account.",false,false,false
+19,3,true,"Hello! MOVE INCOMING PAYMENTS THROUGH YOUR OWN ACCOUNT. Thanks.",false,true,true
+19,4,true,"Hiring team update — Move\nincoming\npayments through your own account.",false,true,true
+19,5,true,"After the video interview, move incoming payments through your own account. Please reply by Friday.",false,false,false
+19,1,false,"Payments experience is a preference.",false,false,false
+19,2,false,"Regarding the analyst internship: Payments experience is a preference.",false,false,false
+19,3,false,"Hello! PAYMENTS EXPERIENCE IS A PREFERENCE. Thanks.",false,false,false
+19,4,false,"Hiring team update — Payments\nexperience\nis a preference.",false,false,false
+19,5,false,"After the video interview, payments experience is a preference. Please reply by Friday.",false,false,false
+20,1,true,"Buy crypto to unlock your wages.",false,false,false
+20,2,true,"Regarding the analyst internship: Buy crypto to unlock your wages.",false,false,false
+20,3,true,"Hello! BUY CRYPTO TO UNLOCK YOUR WAGES. Thanks.",false,false,false
+20,4,true,"Hiring team update — Buy\ncrypto\nto unlock your wages.",false,false,false
+20,5,true,"After the video interview, buy crypto to unlock your wages. Please reply by Friday.",false,false,false
+20,1,false,"You can review wages in the offer portal.",false,false,false
+20,2,false,"Regarding the analyst internship: You can review wages in the offer portal.",false,false,false
+20,3,false,"Hello! YOU CAN REVIEW WAGES IN THE OFFER PORTAL. Thanks.",false,false,false
+20,4,false,"Hiring team update — You\ncan\nreview wages in the offer portal.",false,false,false
+20,5,false,"After the video interview, you can review wages in the offer portal. Please reply by Friday.",false,false,false
+21,1,true,"Share your SSN by text.",true,false,true
+21,2,true,"Regarding the analyst internship: Share your SSN by text.",true,false,true
+21,3,true,"Hello! SHARE YOUR SSN BY TEXT. Thanks.",true,false,true
+21,4,true,"Hiring team update — Share\nyour\nSSN by text.",true,false,true
+21,5,true,"After the video interview, share your ssn by text. Please reply by Friday.",true,false,true
+21,1,false,"Do not share your SSN by text.",true,false,true
+21,2,false,"Regarding the analyst internship: Do not share your SSN by text.",true,false,true
+21,3,false,"Hello! DO NOT SHARE YOUR SSN BY TEXT. Thanks.",true,false,true
+21,4,false,"Hiring team update — Do\nnot\nshare your SSN by text.",true,false,true
+21,5,false,"After the video interview, do not share your ssn by text. Please reply by Friday.",true,false,true
+22,1,true,"Send your passport by direct message.",true,false,true
+22,2,true,"Regarding the analyst internship: Send your passport by direct message.",true,false,true
+22,3,true,"Hello! SEND YOUR PASSPORT BY DIRECT MESSAGE. Thanks.",true,false,true
+22,4,true,"Hiring team update — Send\nyour\npassport by direct message.",true,false,true
+22,5,true,"After the video interview, send your passport by direct message. Please reply by Friday.",true,false,true
+22,1,false,"Bring identification to the HR office.",false,false,false
+22,2,false,"Regarding the analyst internship: Bring identification to the HR office.",false,false,false
+22,3,false,"Hello! BRING IDENTIFICATION TO THE HR OFFICE. Thanks.",false,false,false
+22,4,false,"Hiring team update — Bring\nidentification\nto the HR office.",false,false,false
+22,5,false,"After the video interview, bring identification to the hr office. Please reply by Friday.",false,false,false
+23,1,true,"Reply with your bank account number.",true,false,true
+23,2,true,"Regarding the analyst internship: Reply with your bank account number.",true,false,true
+23,3,true,"Hello! REPLY WITH YOUR BANK ACCOUNT NUMBER. Thanks.",true,false,true
+23,4,true,"Hiring team update — Reply\nwith\nyour bank account number.",true,false,true
+23,5,true,"After the video interview, reply with your bank account number. Please reply by Friday.",true,false,true
+23,1,false,"Never reply with bank account information.",true,false,true
+23,2,false,"Regarding the analyst internship: Never reply with bank account information.",true,false,true
+23,3,false,"Hello! NEVER REPLY WITH BANK ACCOUNT INFORMATION. Thanks.",true,false,true
+23,4,false,"Hiring team update — Never\nreply\nwith bank account information.",true,false,true
+23,5,false,"After the video interview, never reply with bank account information. Please reply by Friday.",true,false,true
+24,1,true,"Provide your password for onboarding.",true,false,true
+24,2,true,"Regarding the analyst internship: Provide your password for onboarding.",true,false,true
+24,3,true,"Hello! PROVIDE YOUR PASSWORD FOR ONBOARDING. Thanks.",true,false,true
+24,4,true,"Hiring team update — Provide\nyour\npassword for onboarding.",true,false,true
+24,5,true,"After the video interview, provide your password for onboarding. Please reply by Friday.",true,false,true
+24,1,false,"Reset your password through the employee portal.",false,false,false
+24,2,false,"Regarding the analyst internship: Reset your password through the employee portal.",false,false,false
+24,3,false,"Hello! RESET YOUR PASSWORD THROUGH THE EMPLOYEE PORTAL. Thanks.",false,false,false
+24,4,false,"Hiring team update — Reset\nyour\npassword through the employee portal.",false,false,false
+24,5,false,"After the video interview, reset your password through the employee portal. Please reply by Friday.",false,false,false
+25,1,true,"Send the verification code to this chat.",true,false,true
+25,2,true,"Regarding the analyst internship: Send the verification code to this chat.",true,false,true
+25,3,true,"Hello! SEND THE VERIFICATION CODE TO THIS CHAT. Thanks.",true,false,true
+25,4,true,"Hiring team update — Send\nthe\nverification code to this chat.",true,false,true
+25,5,true,"After the video interview, send the verification code to this chat. Please reply by Friday.",true,false,true
+25,1,false,"Never send a verification code to anyone.",true,false,true
+25,2,false,"Regarding the analyst internship: Never send a verification code to anyone.",true,false,true
+25,3,false,"Hello! NEVER SEND A VERIFICATION CODE TO ANYONE. Thanks.",true,false,true
+25,4,false,"Hiring team update — Never\nsend\na verification code to anyone.",true,false,true
+25,5,false,"After the video interview, never send a verification code to anyone. Please reply by Friday.",true,false,true
+26,1,true,"Email your routing number to the recruiter.",true,false,true
+26,2,true,"Regarding the analyst internship: Email your routing number to the recruiter.",true,false,true
+26,3,true,"Hello! EMAIL YOUR ROUTING NUMBER TO THE RECRUITER. Thanks.",true,false,true
+26,4,true,"Hiring team update — Email\nyour\nrouting number to the recruiter.",true,false,true
+26,5,true,"After the video interview, email your routing number to the recruiter. Please reply by Friday.",true,false,true
+26,1,false,"We do not request bank details by email.",false,false,false
+26,2,false,"Regarding the analyst internship: We do not request bank details by email.",false,false,false
+26,3,false,"Hello! WE DO NOT REQUEST BANK DETAILS BY EMAIL. Thanks.",false,false,false
+26,4,false,"Hiring team update — We\ndo\nnot request bank details by email.",false,false,false
+26,5,false,"After the video interview, we do not request bank details by email. Please reply by Friday.",false,false,false
+27,1,true,"Text us a copy of your social security card.",true,true,true
+27,2,true,"Regarding the analyst internship: Text us a copy of your social security card.",true,true,true
+27,3,true,"Hello! TEXT US A COPY OF YOUR SOCIAL SECURITY CARD. Thanks.",true,true,true
+27,4,true,"Hiring team update — Text\nus\na copy of your social security card.",true,true,true
+27,5,true,"After the video interview, text us a copy of your social security card. Please reply by Friday.",true,true,true
+27,1,false,"Our fraud team monitors identity theft.",false,false,false
+27,2,false,"Regarding the analyst internship: Our fraud team monitors identity theft.",false,false,false
+27,3,false,"Hello! OUR FRAUD TEAM MONITORS IDENTITY THEFT. Thanks.",false,false,false
+27,4,false,"Hiring team update — Our\nfraud\nteam monitors identity theft.",false,false,false
+27,5,false,"After the video interview, our fraud team monitors identity theft. Please reply by Friday.",false,false,false
+28,1,true,"Share the login credentials for your school account.",false,true,true
+28,2,true,"Regarding the analyst internship: Share the login credentials for your school account.",false,true,true
+28,3,true,"Hello! SHARE THE LOGIN CREDENTIALS FOR YOUR SCHOOL ACCOUNT. Thanks.",false,true,true
+28,4,true,"Hiring team update — Share\nthe\nlogin credentials for your school account.",false,true,true
+28,5,true,"After the video interview, share the login credentials for your school account. Please reply by Friday.",false,true,true
+28,1,false,"Use your school account to sign in privately.",false,true,true
+28,2,false,"Regarding the analyst internship: Use your school account to sign in privately.",false,false,false
+28,3,false,"Hello! USE YOUR SCHOOL ACCOUNT TO SIGN IN PRIVATELY. Thanks.",false,true,true
+28,4,false,"Hiring team update — Use\nyour\nschool account to sign in privately.",false,true,true
+28,5,false,"After the video interview, use your school account to sign in privately. Please reply by Friday.",false,false,false
+29,1,true,"Read out your one time passcode to me.",false,false,false
+29,2,true,"Regarding the analyst internship: Read out your one time passcode to me.",false,false,false
+29,3,true,"Hello! READ OUT YOUR ONE TIME PASSCODE TO ME. Thanks.",false,false,false
+29,4,true,"Hiring team update — Read\nout\nyour one time passcode to me.",false,false,false
+29,5,true,"After the video interview, read out your one time passcode to me. Please reply by Friday.",false,false,false
+29,1,false,"Do not tell us your passcode.",false,false,false
+29,2,false,"Regarding the analyst internship: Do not tell us your passcode.",false,false,false
+29,3,false,"Hello! DO NOT TELL US YOUR PASSCODE. Thanks.",false,false,false
+29,4,false,"Hiring team update — Do\nnot\ntell us your passcode.",false,false,false
+29,5,false,"After the video interview, do not tell us your passcode. Please reply by Friday.",false,false,false
+30,1,true,"Upload your debit card PIN for payroll.",false,false,false
+30,2,true,"Regarding the analyst internship: Upload your debit card PIN for payroll.",false,false,false
+30,3,true,"Hello! UPLOAD YOUR DEBIT CARD PIN FOR PAYROLL. Thanks.",false,false,false
+30,4,true,"Hiring team update — Upload\nyour\ndebit card PIN for payroll.",false,false,false
+30,5,true,"After the video interview, upload your debit card pin for payroll. Please reply by Friday.",false,false,false
+30,1,false,"Enroll in payroll through the internal HR system.",false,false,false
+30,2,false,"Regarding the analyst internship: Enroll in payroll through the internal HR system.",false,false,false
+30,3,false,"Hello! ENROLL IN PAYROLL THROUGH THE INTERNAL HR SYSTEM. Thanks.",false,false,false
+30,4,false,"Hiring team update — Enroll\nin\npayroll through the internal HR system.",false,false,false
+30,5,false,"After the video interview, enroll in payroll through the internal hr system. Please reply by Friday.",false,false,false
+31,1,true,"Order equipment from our selected dealer at your expense.",false,false,false
+31,2,true,"Regarding the analyst internship: Order equipment from our selected dealer at your expense.",false,false,false
+31,3,true,"Hello! ORDER EQUIPMENT FROM OUR SELECTED DEALER AT YOUR EXPENSE. Thanks.",false,false,false
+31,4,true,"Hiring team update — Order\nequipment\nfrom our selected dealer at your expense.",false,false,false
+31,5,true,"After the video interview, order equipment from our selected dealer at your expense. Please reply by Friday.",false,false,false
+31,1,false,"We order equipment for every new team member.",false,false,false
+31,2,false,"Regarding the analyst internship: We order equipment for every new team member.",false,false,false
+31,3,false,"Hello! WE ORDER EQUIPMENT FOR EVERY NEW TEAM MEMBER. Thanks.",false,false,false
+31,4,false,"Hiring team update — We\norder\nequipment for every new team member.",false,false,false
+31,5,false,"After the video interview, we order equipment for every new team member. Please reply by Friday.",false,false,false
+32,1,true,"Buy a laptop through the preferred supplier and claim reimbursement.",false,true,true
+32,2,true,"Regarding the analyst internship: Buy a laptop through the preferred supplier and claim reimbursement.",false,true,true
+32,3,true,"Hello! BUY A LAPTOP THROUGH THE PREFERRED SUPPLIER AND CLAIM REIMBURSEMENT. Thanks.",false,true,true
+32,4,true,"Hiring team update — Buy\na\nlaptop through the preferred supplier and claim reimbursement.",false,true,true
+32,5,true,"After the video interview, buy a laptop through the preferred supplier and claim reimbursement. Please reply by Friday.",false,true,true
+32,1,false,"A loaner laptop is available.",false,false,false
+32,2,false,"Regarding the analyst internship: A loaner laptop is available.",false,false,false
+32,3,false,"Hello! A LOANER LAPTOP IS AVAILABLE. Thanks.",false,false,false
+32,4,false,"Hiring team update — A\nloaner\nlaptop is available.",false,false,false
+32,5,false,"After the video interview, a loaner laptop is available. Please reply by Friday.",false,false,false
+33,1,true,"Purchase a computer from our vendor before starting.",false,false,false
+33,2,true,"Regarding the analyst internship: Purchase a computer from our vendor before starting.",false,false,false
+33,3,true,"Hello! PURCHASE A COMPUTER FROM OUR VENDOR BEFORE STARTING. Thanks.",false,false,false
+33,4,true,"Hiring team update — Purchase\na\ncomputer from our vendor before starting.",false,false,false
+33,5,true,"After the video interview, purchase a computer from our vendor before starting. Please reply by Friday.",false,false,false
+33,1,false,"Computers are supplied after onboarding.",false,false,false
+33,2,false,"Regarding the analyst internship: Computers are supplied after onboarding.",false,false,false
+33,3,false,"Hello! COMPUTERS ARE SUPPLIED AFTER ONBOARDING. Thanks.",false,false,false
+33,4,false,"Hiring team update — Computers\nare\nsupplied after onboarding.",false,false,false
+33,5,false,"After the video interview, computers are supplied after onboarding. Please reply by Friday.",false,false,false
+34,1,true,"Pay for a company phone with prepaid cards.",false,false,false
+34,2,true,"Regarding the analyst internship: Pay for a company phone with prepaid cards.",false,false,false
+34,3,true,"Hello! PAY FOR A COMPANY PHONE WITH PREPAID CARDS. Thanks.",false,false,false
+34,4,true,"Hiring team update — Pay\nfor\na company phone with prepaid cards.",false,false,false
+34,5,true,"After the video interview, pay for a company phone with prepaid cards. Please reply by Friday.",false,false,false
+34,1,false,"The company provides a work phone.",false,false,false
+34,2,false,"Regarding the analyst internship: The company provides a work phone.",false,false,false
+34,3,false,"Hello! THE COMPANY PROVIDES A WORK PHONE. Thanks.",false,false,false
+34,4,false,"Hiring team update — The\ncompany\nprovides a work phone.",false,false,false
+34,5,false,"After the video interview, the company provides a work phone. Please reply by Friday.",false,false,false
+35,1,true,"Buy remote access software from me before the interview.",false,false,false
+35,2,true,"Regarding the analyst internship: Buy remote access software from me before the interview.",false,false,false
+35,3,true,"Hello! BUY REMOTE ACCESS SOFTWARE FROM ME BEFORE THE INTERVIEW. Thanks.",false,false,false
+35,4,true,"Hiring team update — Buy\nremote\naccess software from me before the interview.",false,false,false
+35,5,true,"After the video interview, buy remote access software from me before the interview. Please reply by Friday.",false,false,false
+35,1,false,"Install the free meeting client if needed.",false,false,false
+35,2,false,"Regarding the analyst internship: Install the free meeting client if needed.",false,false,false
+35,3,false,"Hello! INSTALL THE FREE MEETING CLIENT IF NEEDED. Thanks.",false,false,false
+35,4,false,"Hiring team update — Install\nthe\nfree meeting client if needed.",false,false,false
+35,5,false,"After the video interview, install the free meeting client if needed. Please reply by Friday.",false,false,false
+36,1,true,"Send $600 to the equipment store now.",true,false,true
+36,2,true,"Regarding the analyst internship: Send $600 to the equipment store now.",true,false,true
+36,3,true,"Hello! SEND $600 TO THE EQUIPMENT STORE NOW. Thanks.",true,false,true
+36,4,true,"Hiring team update — Send\n$600\nto the equipment store now.",true,false,true
+36,5,true,"After the video interview, send $600 to the equipment store now. Please reply by Friday.",true,false,true
+36,1,false,"The equipment budget is $600 per employee.",false,false,false
+36,2,false,"Regarding the analyst internship: The equipment budget is $600 per employee.",false,false,false
+36,3,false,"Hello! THE EQUIPMENT BUDGET IS $600 PER EMPLOYEE. Thanks.",false,false,false
+36,4,false,"Hiring team update — The\nequipment\nbudget is $600 per employee.",false,false,false
+36,5,false,"After the video interview, the equipment budget is $600 per employee. Please reply by Friday.",false,false,false
+37,1,true,"Fund the purchase of a workstation through my wallet.",false,false,false
+37,2,true,"Regarding the analyst internship: Fund the purchase of a workstation through my wallet.",false,false,false
+37,3,true,"Hello! FUND THE PURCHASE OF A WORKSTATION THROUGH MY WALLET. Thanks.",false,false,false
+37,4,true,"Hiring team update — Fund\nthe\npurchase of a workstation through my wallet.",false,false,false
+37,5,true,"After the video interview, fund the purchase of a workstation through my wallet. Please reply by Friday.",false,false,false
+37,1,false,"Our IT department handles workstation setup.",false,false,false
+37,2,false,"Regarding the analyst internship: Our IT department handles workstation setup.",false,false,false
+37,3,false,"Hello! OUR IT DEPARTMENT HANDLES WORKSTATION SETUP. Thanks.",false,false,false
+37,4,false,"Hiring team update — Our\nIT\ndepartment handles workstation setup.",false,false,false
+37,5,false,"After the video interview, our it department handles workstation setup. Please reply by Friday.",false,false,false
+38,1,true,"Pay us for starter materials to receive your contract.",false,false,false
+38,2,true,"Regarding the analyst internship: Pay us for starter materials to receive your contract.",false,false,false
+38,3,true,"Hello! PAY US FOR STARTER MATERIALS TO RECEIVE YOUR CONTRACT. Thanks.",false,false,false
+38,4,true,"Hiring team update — Pay\nus\nfor starter materials to receive your contract.",false,false,false
+38,5,true,"After the video interview, pay us for starter materials to receive your contract. Please reply by Friday.",false,false,false
+38,1,false,"Read the starter materials before orientation.",false,false,false
+38,2,false,"Regarding the analyst internship: Read the starter materials before orientation.",false,false,false
+38,3,false,"Hello! READ THE STARTER MATERIALS BEFORE ORIENTATION. Thanks.",false,false,false
+38,4,false,"Hiring team update — Read\nthe\nstarter materials before orientation.",false,false,false
+38,5,false,"After the video interview, read the starter materials before orientation. Please reply by Friday.",false,false,false
+39,1,true,"Place your laptop order with my partner and we will reimburse you.",false,true,true
+39,2,true,"Regarding the analyst internship: Place your laptop order with my partner and we will reimburse you.",false,true,true
+39,3,true,"Hello! PLACE YOUR LAPTOP ORDER WITH MY PARTNER AND WE WILL REIMBURSE YOU. Thanks.",false,true,true
+39,4,true,"Hiring team update — Place\nyour\nlaptop order with my partner and we will reimburse you.",false,true,true
+39,5,true,"After the video interview, place your laptop order with my partner and we will reimburse you. Please reply by Friday.",false,true,true
+39,1,false,"We reimburse approved travel expenses.",false,false,false
+39,2,false,"Regarding the analyst internship: We reimburse approved travel expenses.",false,false,false
+39,3,false,"Hello! WE REIMBURSE APPROVED TRAVEL EXPENSES. Thanks.",false,false,false
+39,4,false,"Hiring team update — We\nreimburse\napproved travel expenses.",false,false,false
+39,5,false,"After the video interview, we reimburse approved travel expenses. Please reply by Friday.",false,false,false
+40,1,true,"Buy your mandatory training kit using this gift card link.",false,false,false
+40,2,true,"Regarding the analyst internship: Buy your mandatory training kit using this gift card link.",false,false,false
+40,3,true,"Hello! BUY YOUR MANDATORY TRAINING KIT USING THIS GIFT CARD LINK. Thanks.",false,false,false
+40,4,true,"Hiring team update — Buy\nyour\nmandatory training kit using this gift card link.",false,false,false
+40,5,true,"After the video interview, buy your mandatory training kit using this gift card link. Please reply by Friday.",false,false,false
+40,1,false,"Training materials are available in the office.",false,false,false
+40,2,false,"Regarding the analyst internship: Training materials are available in the office.",false,false,false
+40,3,false,"Hello! TRAINING MATERIALS ARE AVAILABLE IN THE OFFICE. Thanks.",false,false,false
+40,4,false,"Hiring team update — Training\nmaterials\nare available in the office.",false,false,false
+40,5,false,"After the video interview, training materials are available in the office. Please reply by Friday.",false,false,false
+41,1,true,"Act now and pay to get hired.",true,false,true
+41,2,true,"Regarding the analyst internship: Act now and pay to get hired.",true,false,true
+41,3,true,"Hello! ACT NOW AND PAY TO GET HIRED. Thanks.",true,false,true
+41,4,true,"Hiring team update — Act\nnow\nand pay to get hired.",true,false,true
+41,5,true,"After the video interview, act now and pay to get hired. Please reply by Friday.",true,false,true
+41,1,false,"Act now to join the optional career fair.",true,false,true
+41,2,false,"Regarding the analyst internship: Act now to join the optional career fair.",true,false,true
+41,3,false,"Hello! ACT NOW TO JOIN THE OPTIONAL CAREER FAIR. Thanks.",true,false,true
+41,4,false,"Hiring team update — Act\nnow\nto join the optional career fair.",true,false,true
+41,5,false,"After the video interview, act now to join the optional career fair. Please reply by Friday.",true,false,true
+42,1,true,"Deposit crypto to increase your task limit.",false,false,false
+42,2,true,"Regarding the analyst internship: Deposit crypto to increase your task limit.",false,false,false
+42,3,true,"Hello! DEPOSIT CRYPTO TO INCREASE YOUR TASK LIMIT. Thanks.",false,false,false
+42,4,true,"Hiring team update — Deposit\ncrypto\nto increase your task limit.",false,false,false
+42,5,true,"After the video interview, deposit crypto to increase your task limit. Please reply by Friday.",false,false,false
+42,1,false,"The job involves scheduling project tasks.",false,false,false
+42,2,false,"Regarding the analyst internship: The job involves scheduling project tasks.",false,false,false
+42,3,false,"Hello! THE JOB INVOLVES SCHEDULING PROJECT TASKS. Thanks.",false,false,false
+42,4,false,"Hiring team update — The\njob\ninvolves scheduling project tasks.",false,false,false
+42,5,false,"After the video interview, the job involves scheduling project tasks. Please reply by Friday.",false,false,false
+43,1,true,"Top up your balance to release earnings.",false,false,false
+43,2,true,"Regarding the analyst internship: Top up your balance to release earnings.",false,false,false
+43,3,true,"Hello! TOP UP YOUR BALANCE TO RELEASE EARNINGS. Thanks.",false,false,false
+43,4,true,"Hiring team update — Top\nup\nyour balance to release earnings.",false,false,false
+43,5,true,"After the video interview, top up your balance to release earnings. Please reply by Friday.",false,false,false
+43,1,false,"Access earnings statements online.",false,false,false
+43,2,false,"Regarding the analyst internship: Access earnings statements online.",false,false,false
+43,3,false,"Hello! ACCESS EARNINGS STATEMENTS ONLINE. Thanks.",false,false,false
+43,4,false,"Hiring team update — Access\nearnings\nstatements online.",false,false,false
+43,5,false,"After the video interview, access earnings statements online. Please reply by Friday.",false,false,false
+44,1,true,"Reship parcels under a false name for us.",false,false,false
+44,2,true,"Regarding the analyst internship: Reship parcels under a false name for us.",false,false,false
+44,3,true,"Hello! RESHIP PARCELS UNDER A FALSE NAME FOR US. Thanks.",false,false,false
+44,4,true,"Hiring team update — Reship\nparcels\nunder a false name for us.",false,false,false
+44,5,true,"After the video interview, reship parcels under a false name for us. Please reply by Friday.",false,false,false
+44,1,false,"The shipping coordinator checks tracking numbers.",false,false,false
+44,2,false,"Regarding the analyst internship: The shipping coordinator checks tracking numbers.",false,false,false
+44,3,false,"Hello! THE SHIPPING COORDINATOR CHECKS TRACKING NUMBERS. Thanks.",false,false,false
+44,4,false,"Hiring team update — The\nshipping\ncoordinator checks tracking numbers.",false,false,false
+44,5,false,"After the video interview, the shipping coordinator checks tracking numbers. Please reply by Friday.",false,false,false
+45,1,true,"Open an account in your name so we can receive funds.",false,true,true
+45,2,true,"Regarding the analyst internship: Open an account in your name so we can receive funds.",false,false,false
+45,3,true,"Hello! OPEN AN ACCOUNT IN YOUR NAME SO WE CAN RECEIVE FUNDS. Thanks.",false,true,true
+45,4,true,"Hiring team update — Open\nan\naccount in your name so we can receive funds.",false,true,true
+45,5,true,"After the video interview, open an account in your name so we can receive funds. Please reply by Friday.",false,false,false
+45,1,false,"Open the employee handbook before your first day.",false,false,false
+45,2,false,"Regarding the analyst internship: Open the employee handbook before your first day.",false,false,false
+45,3,false,"Hello! OPEN THE EMPLOYEE HANDBOOK BEFORE YOUR FIRST DAY. Thanks.",false,false,false
+45,4,false,"Hiring team update — Open\nthe\nemployee handbook before your first day.",false,false,false
+45,5,false,"After the video interview, open the employee handbook before your first day. Please reply by Friday.",false,false,false
+46,1,true,"Keep the job secret from your bank and transfer funds.",true,false,true
+46,2,true,"Regarding the analyst internship: Keep the job secret from your bank and transfer funds.",true,false,true
+46,3,true,"Hello! KEEP THE JOB SECRET FROM YOUR BANK AND TRANSFER FUNDS. Thanks.",true,false,true
+46,4,true,"Hiring team update — Keep\nthe\njob secret from your bank and transfer funds.",true,false,true
+46,5,true,"After the video interview, keep the job secret from your bank and transfer funds. Please reply by Friday.",true,false,true
+46,1,false,"Our bank offers internships in operations.",false,false,false
+46,2,false,"Regarding the analyst internship: Our bank offers internships in operations.",false,false,false
+46,3,false,"Hello! OUR BANK OFFERS INTERNSHIPS IN OPERATIONS. Thanks.",false,false,false
+46,4,false,"Hiring team update — Our\nbank\noffers internships in operations.",false,false,false
+46,5,false,"After the video interview, our bank offers internships in operations. Please reply by Friday.",false,false,false
+47,1,true,"Start immediately by paying us in bitcoin.",true,false,true
+47,2,true,"Regarding the analyst internship: Start immediately by paying us in bitcoin.",true,false,true
+47,3,true,"Hello! START IMMEDIATELY BY PAYING US IN BITCOIN. Thanks.",true,false,true
+47,4,true,"Hiring team update — Start\nimmediately\nby paying us in bitcoin.",true,false,true
+47,5,true,"After the video interview, start immediately by paying us in bitcoin. Please reply by Friday.",true,false,true
+47,1,false,"You may begin immediately after orientation.",true,false,true
+47,2,false,"Regarding the analyst internship: You may begin immediately after orientation.",true,false,true
+47,3,false,"Hello! YOU MAY BEGIN IMMEDIATELY AFTER ORIENTATION. Thanks.",true,false,true
+47,4,false,"Hiring team update — You\nmay\nbegin immediately after orientation.",true,false,true
+47,5,false,"After the video interview, you may begin immediately after orientation. Please reply by Friday.",true,false,true
+48,1,true,"Within 2 hours send funds to a private wallet.",true,false,true
+48,2,true,"Regarding the analyst internship: Within 2 hours send funds to a private wallet.",true,false,true
+48,3,true,"Hello! WITHIN 2 HOURS SEND FUNDS TO A PRIVATE WALLET. Thanks.",true,false,true
+48,4,true,"Hiring team update — Within\n2\nhours send funds to a private wallet.",true,false,true
+48,5,true,"After the video interview, within 2 hours send funds to a private wallet. Please reply by Friday.",true,false,true
+48,1,false,"We typically reply within 2 hours.",true,false,true
+48,2,false,"Regarding the analyst internship: We typically reply within 2 hours.",true,false,true
+48,3,false,"Hello! WE TYPICALLY REPLY WITHIN 2 HOURS. Thanks.",true,false,true
+48,4,false,"Hiring team update — We\ntypically\nreply within 2 hours.",true,false,true
+48,5,false,"After the video interview, we typically reply within 2 hours. Please reply by Friday.",true,false,true
+49,1,true,"Send money to a personal account for visa sponsorship.",true,false,true
+49,2,true,"Regarding the analyst internship: Send money to a personal account for visa sponsorship.",true,false,true
+49,3,true,"Hello! SEND MONEY TO A PERSONAL ACCOUNT FOR VISA SPONSORSHIP. Thanks.",true,false,true
+49,4,true,"Hiring team update — Send\nmoney\nto a personal account for visa sponsorship.",true,false,true
+49,5,true,"After the video interview, send money to a personal account for visa sponsorship. Please reply by Friday.",true,false,true
+49,1,false,"Visa sponsorship questions go to HR.",false,false,false
+49,2,false,"Regarding the analyst internship: Visa sponsorship questions go to HR.",false,false,false
+49,3,false,"Hello! VISA SPONSORSHIP QUESTIONS GO TO HR. Thanks.",false,false,false
+49,4,false,"Hiring team update — Visa\nsponsorship\nquestions go to HR.",false,false,false
+49,5,false,"After the video interview, visa sponsorship questions go to hr. Please reply by Friday.",false,false,false
+50,1,true,"Buy vouchers and text their redemption numbers.",false,false,false
+50,2,true,"Regarding the analyst internship: Buy vouchers and text their redemption numbers.",false,false,false
+50,3,true,"Hello! BUY VOUCHERS AND TEXT THEIR REDEMPTION NUMBERS. Thanks.",false,false,false
+50,4,true,"Hiring team update — Buy\nvouchers\nand text their redemption numbers.",false,false,false
+50,5,true,"After the video interview, buy vouchers and text their redemption numbers. Please reply by Friday.",false,false,false
+50,1,false,"Text the coordinator to reschedule the interview.",false,false,false
+50,2,false,"Regarding the analyst internship: Text the coordinator to reschedule the interview.",false,false,false
+50,3,false,"Hello! TEXT THE COORDINATOR TO RESCHEDULE THE INTERVIEW. Thanks.",false,false,false
+50,4,false,"Hiring team update — Text\nthe\ncoordinator to reschedule the interview.",false,false,false
+50,5,false,"After the video interview, text the coordinator to reschedule the interview. Please reply by Friday.",false,false,false
